@@ -26,3 +26,11 @@ Still open from that reply: Table 4 remains the planned five-realisation analysi
 
 ## 5. Main forecasting table rebuilt on the 30-realisation repetition (script 61)
 At the author's request the two cross-school blocks of the main forecasting table (Table 4) and the transfer figure now use the 30-realisation contrasts (`tables/T_forecast_v13.tex`, `figures/v13_fig_transfer.pdf`). The planned five-realisation cross-school rows are kept unchanged as Supplementary Table S22 and the text says which is which. Unchanged and still on the planned realisations: the external blocks of Table 4 (UPC, Aalborg; three realisations), the per-room forest figure, the audit figure and the equivalence tests (Table S10).
+
+## 6. Identifiability diagnostics and propagation of reference, volume and airflow uncertainty (scripts 62, 63)
+Files: `results/ident_v13.csv`, `ident_v13_profile.csv`, `physval_v13_aalto.csv`, `physval_v13.txt`; Supplementary Tables S23, S24 and Fig. S4. The refits reproduce the stored output-error estimates (Aalto c_a 1.004, RMSE 67.893 ppm).
+- Profile of the trajectory RMSE over a fixed emission scale (grid 0-2, step 0.05, other parameters refitted). Aalto: minimum at 1.00, within 1 % only for 0.95-1.05, and 76.4 ppm against 67.9 at c_a = 0.75. Forcing c_a = 1 elsewhere raises the RMSE by 58 % (ROBOD 3), 31 % (ROBOD 4), 65 % (ROBOD 5), 20 % (SDU 1), 5 % (SDU 2) and 12 % (SDU 3).
+- Condition number of the column-scaled Jacobian at the optimum: 6.7 in Aalto and 2.0-9.4 in the other six rooms. The low scales are therefore not explained by a flat objective (SDU 2 is the partial exception: 0.25-0.45 within 1 %).
+- Aalto in absolute units (independent of the reference): E1 3.4 (3.2-3.7), E4 4.5 (4.2-4.9), E5 exact 4.8 (4.4-5.3) mL/s per person; reference range 3.1-6.0. Against the ends of that range the E4 scale is 0.75-1.46.
+- Removal ratio: E4 0.79 (0.72-0.86) reaches one only with the airflow overstated by 21 % (14 % at the upper limit) or the volume understated by 27 % (16 %). With assumed tolerances of +-5 % (volume) and +-10 % (airflow), uniform, 0.67-0.92; E5 exact 0.73-1.01.
+Caveats: the tolerances are illustrative assumptions, not instrument specifications (none was found in the dataset documentation used here); Jacobian-based correlations ignore residual autocorrelation and are descriptive.
