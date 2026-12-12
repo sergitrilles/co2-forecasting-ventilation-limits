@@ -58,4 +58,4 @@ The code is released under the MIT licence (see `LICENSE`). The datasets keep th
 
 ## Citation
 
-See `CITATION.cff`. The archived version of this repository has a DOI on Zenodo, given in the article.
+See `CITATION.cff`. Version 1.0.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25120399 (all versions: https://doi.org/10.5281/zenodo.25120398).
