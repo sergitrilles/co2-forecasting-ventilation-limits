@@ -22,7 +22,7 @@ def save(fig, name):
 
 # =========================================================== Figure 1: the phenomenon
 G = grid()
-fig = plt.figure(figsize=(6.5, 5.9)); gs = fig.add_gridspec(2, 3, hspace=.5, wspace=.75, width_ratios=[1.1, 1, 1], height_ratios=[1, 1.25])
+fig = plt.figure(figsize=(6.5, 5.9)); gs = fig.add_gridspec(2, 3, hspace=.5, wspace=.75, width_ratios=[1.45, 1, 1], height_ratios=[1, 1.25])
 ax = fig.add_subplot(gs[0, :]); x = G["VA_03"]; n = int(len(x) * .6); c = x.co2.values[:n].astype(float)
 sur = phase_randomized(c, np.random.default_rng(1000)); a, b = 288 * 6, 288 * 10; t = np.arange(b - a) / 288
 ax.plot(t, c[a:b], color=K, label="measured CO$_2$, classroom VA_03")
@@ -35,7 +35,7 @@ pers = [0.924, 0.973, 0.980]; best = [0.927, 0.979, np.nan]
 xx = np.arange(3); ax.bar(xx - .18, pers, .34, color=GR, label="persistence")
 ax.bar(xx[:2] + .18, best[:2], .34, color=K, label="best learned model")
 ax.text(2.18, .905, "all models below persistence", ha="center", va="bottom", fontsize=8.2, rotation=90)
-ax.set_xticks(xx); ax.set_xticklabels(sets, fontsize=6.6); ax.set_ylim(.9, 1.02); ax.set_yticks([.9, .92, .94, .96, .98, 1.0]); ax.set_ylabel("R$^2$ at 5 min (axis from 0.9)"); ax.legend(fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.24)); lab(ax, "b", -0.3)
+ax.set_xticks(xx); ax.set_xticklabels(sets, fontsize=7.6); ax.set_ylim(.9, 1.02); ax.set_yticks([.9, .92, .94, .96, .98, 1.0]); ax.set_ylabel("R$^2$ at 5 min (axis from 0.9)"); ax.legend(fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.24)); lab(ax, "b", -0.3)
 # 1c: ridge real vs noise across all test sets and horizons
 ax = fig.add_subplot(gs[1, 1])
 SS = pd.read_csv(R + "confirm_skill_by_school.csv").rename(columns=str)

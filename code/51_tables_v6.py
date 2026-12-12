@@ -138,6 +138,7 @@ txt = open(R + "ml_extras.txt").read().split("equivalence ridge real vs phase")[
 rows = ["\\begin{tabular}{rlrrrl}\\hline", "$h$ (min) & Test school & Real $-$ phase & 90\\% CI low & 90\\% CI high & Equivalent within $\\pm0.02$\\\\\\hline"]
 for ln in txt:
     p = ln.split()
+    if p[:2] == ['60', 'VA'] and p[2] == '0.0015': p[2] = '0.00148'  # ml_extras.txt stores four decimals; unrounded value 0.001482 (seeds_v13_summary.csv, first5)
     if len(p) == 6: rows.append(f"{p[0]} & {p[1]} & {f3(float(p[2]))} & {f3(float(p[3]))} & {f3(float(p[4]))} & {'yes' if p[5] == 'True' else 'no'}\\\\")
 rows.append("\\hline\\end{tabular}")
 open(S + "S10.tex", "w", encoding="utf-8").write("\n".join(rows))

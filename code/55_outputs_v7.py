@@ -134,7 +134,7 @@ def lab(ax, s, x=-0.14, y=1.04): ax.text(x, y, s, transform=ax.transAxes, fontwe
 def save(fig, name): fig.savefig(f"../figures/{name}.pdf"); fig.savefig(f"../figures/{name}.png", dpi=220); plt.close(fig)
 
 Ss = pd.read_csv(R + "estimators_sim.csv")
-fig = plt.figure(figsize=(6.5, 7.9)); gs = fig.add_gridspec(4, 3, height_ratios=[1, 0.75, 0.22, 0.22], hspace=.95, wspace=.6)
+fig = plt.figure(figsize=(6.5, 7.9)); gs = fig.add_gridspec(4, 3, height_ratios=[1, 0.75, 0.22, 0.22], hspace=1.1, wspace=.6)
 ests = ["E1 diff+OLS", "E2 integrated", "E3 exact one-step", "E4 output error", "E5 output error + sensor lag"]
 ax = fig.add_subplot(gs[0, 0]); lab(ax, "a")
 for j, (nz, tau, name, col) in enumerate([(0.0, 0.0, "no noise, no lag", K), (10.0, 0.0, "10 ppm noise", BL), (10.0, 5.0, "10 ppm noise, 5-min lag", RE)]):
@@ -176,14 +176,14 @@ P(f"Fig d: held-out day {held}, segment {len(m)} min; RMSE OE {rm(sim_oe):.1f}, 
 ax = fig.add_subplot(gs[1, :]); lab(ax, "d", x=-0.05)
 ax.plot(hrs, x[m], color=K, lw=.9, label="observed excess"); ax.plot(hrs, sim_oe, color=BL, lw=1.1, label=f"output error, simulated from the first value (RMSE {rm(sim_oe):.0f} ppm)")
 ax.plot(hrs, sim_e1, color=RE, lw=1.1, ls="--", label=f"E1 parameters, simulated (RMSE {rm(sim_e1):.0f} ppm)")
-ax.set_ylabel("excess CO$_2$ (ppm)"); ax.legend(fontsize=7.6, ncol=1, loc="upper right"); ax.set_ylim(-20, 980); ax.set_xlim(hrs[0], hrs[-1])
+ax.set_ylabel("excess CO$_2$ (ppm)"); ax.legend(fontsize=7.6, ncol=1, loc="upper right"); ax.set_ylim(-20, 1250); ax.set_xlim(hrs[0], hrs[-1])
 ax.text(0.04, 1.04, f"Aalto, {t[0]:%d %b %Y}: held-out day ({len(m)} min); parameters fitted on the other days", transform=ax.transAxes, fontsize=9); ax.tick_params(labelbottom=False)
-ax2 = fig.add_subplot(gs[2, :], sharex=ax); ax2.step(hrs, N[m], where="post", color=VE, lw=1); ax2.set_ylabel("occupants", fontsize=7.2); ax2.tick_params(labelbottom=False)
-ax3 = fig.add_subplot(gs[3, :], sharex=ax); ax3.plot(hrs, dd.Q.values[m] / 3.6, color=PU, lw=1); ax3.set_ylabel("airflow\n(L s$^{-1}$)", fontsize=7.2); ax3.set_xlabel("hours from segment start")
+ax2 = fig.add_subplot(gs[2, :], sharex=ax); ax2.step(hrs, N[m], where="post", color=VE, lw=1); ax2.set_ylabel("occupants", fontsize=8); ax2.tick_params(labelbottom=False)
+ax3 = fig.add_subplot(gs[3, :], sharex=ax); ax3.plot(hrs, dd.Q.values[m] / 3.6, color=PU, lw=1); ax3.set_ylabel("airflow\n(L s$^{-1}$)", fontsize=8); ax3.set_xlabel("hours from segment start")
 save(fig, "v7_fig_estimators")
 
 MF = pd.read_csv(R + "meta_feedback.csv"); ME = pd.read_csv(R + "meta_feedback_extra.csv")
-fig, axs = plt.subplots(1, 2, figsize=(6.5, 3.9), gridspec_kw=dict(width_ratios=[1, 1.0], wspace=.55))
+fig, axs = plt.subplots(1, 2, figsize=(6.5, 3.9), gridspec_kw=dict(width_ratios=[1, 1.0], wspace=.85))
 ax = axs[0]; lab(ax, "a")
 pol = [("closed", "demand control", RE), ("occupancy", "occupancy schedule", OR), ("open_c", "independent (duty of DCV)", BL), ("open_o", "independent (duty of occ.)", VE)]
 for p, nm, col in pol:
