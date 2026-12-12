@@ -1,0 +1,11 @@
+unit test, tau (min) and update: (0.2, 'exact') max abs error (ppm): 0.0
+unit test, tau (min) and update: (0.2, 'hold') max abs error (ppm): 18.8882
+unit test, tau (min) and update: (1.1, 'exact') max abs error (ppm): 0.0
+unit test, tau (min) and update: (1.1, 'hold') max abs error (ppm): 10.9167
+unit test, tau (min) and update: (5.0, 'exact') max abs error (ppm): 0.0
+unit test, tau (min) and update: (5.0, 'hold') max abs error (ppm): 5.4806
+unit test, tau (min) and update: (20.0, 'exact') max abs error (ppm): 0.0
+unit test, tau (min) and update: (20.0, 'hold') max abs error (ppm): 1.7628
+                  est    c_a  c_a_lo  c_a_hi      k   k_lo   k_hi   lam0  lam0_lo  lam0_hi    tau  tau_lo  tau_hi  removal_ratio  removal_ratio_lo  removal_ratio_hi    rmse  rmse_lo  rmse_hi  boot_tau_at_bound  boot_not_converged
+0  E5 zero-order hold  1.074   0.979   1.179  0.756  0.645  0.869  0.314     0.11    0.534  1.099   0.483   1.781          0.852             0.767             0.947  66.545   57.058   73.808              0.001                 0.0
+1            E5 exact  1.076   0.980   1.185  0.757  0.643  0.872  0.313     0.11    0.534  1.631   1.095   2.325          0.853             0.767             0.951  66.560   57.081   73.838              0.000                 0.0
