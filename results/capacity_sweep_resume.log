@@ -1,0 +1,48 @@
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] El sistema no puede encontrar el archivo especificado
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 501, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 969, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1438, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+{"h": 60, "transfer": "VA->VF", "world": "phase", "seed": 2, "model": "hgb_large", "skill": 0.12632750839651175}
+{"h": 60, "transfer": "VA->VF", "world": "phase", "seed": 2, "model": "hgb_earlystop", "skill": 0.11560300330894413}
+{"h": 60, "transfer": "VA->VF", "world": "phase", "seed": 2, "model": "gru_32x1_15ep", "skill": 0.12334520474409116}
+{"h": 60, "transfer": "VA->VF", "world": "phase", "seed": 2, "model": "gru_64x2_40ep", "skill": 0.10978895634995389}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "ridge", "skill": 0.19488310101508555}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "hgb_default", "skill": 0.1292904606515396}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "hgb_small", "skill": 0.16340377136964157}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "hgb_large", "skill": 0.13290712393383552}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "hgb_earlystop", "skill": 0.12449897639673413}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "gru_32x1_15ep", "skill": 0.21070293649607108}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 0, "model": "gru_64x2_40ep", "skill": 0.19626050653403804}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 1, "model": "gru_32x1_15ep", "skill": 0.2348755366652282}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 1, "model": "gru_64x2_40ep", "skill": 0.2142667037577436}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 2, "model": "gru_32x1_15ep", "skill": 0.21562802927310087}
+{"h": 60, "transfer": "all->ext", "world": "real", "seed": 2, "model": "gru_64x2_40ep", "skill": 0.17722550487020527}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "ridge", "skill": 0.1892427429655248}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "hgb_default", "skill": 0.06787087262052194}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "hgb_small", "skill": 0.06855866861614357}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "hgb_large", "skill": 0.06719842786771557}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "hgb_earlystop", "skill": 0.06827730973519108}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "gru_32x1_15ep", "skill": 0.1508587710866801}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 0, "model": "gru_64x2_40ep", "skill": 0.15630584265386516}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "ridge", "skill": 0.20137882553685116}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "hgb_default", "skill": 0.06794547372210313}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "hgb_small", "skill": 0.07914321105629285}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "hgb_large", "skill": 0.06259010082812155}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "hgb_earlystop", "skill": 0.0712334056721452}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "gru_32x1_15ep", "skill": 0.1432009510900233}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 1, "model": "gru_64x2_40ep", "skill": 0.13206280431718354}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "ridge", "skill": 0.19637532381608758}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "hgb_default", "skill": 0.05505403813958076}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "hgb_small", "skill": 0.04798813840479066}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "hgb_large", "skill": 0.051173212115109945}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "hgb_earlystop", "skill": 0.052031699474878956}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "gru_32x1_15ep", "skill": 0.1434472362643504}
+{"h": 60, "transfer": "all->ext", "world": "phase", "seed": 2, "model": "gru_64x2_40ep", "skill": 0.12855752290208045}

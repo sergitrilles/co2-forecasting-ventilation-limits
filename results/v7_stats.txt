@@ -1,0 +1,48 @@
+A. UPC ordered pairs: 32/35 = 0.914; sessions with pairs 23, institutions 12
+   cluster bootstrap by session (k=23): 95% CI (0.806, 1.0)
+   cluster bootstrap by site (k=12): 95% CI (0.812, 1.0)
+   sessions with every pair correctly ordered: 20/23; institutions with all pairs correct: 9/12
+B. Aalborg: 6 rooms, 157 calendar days (mean share of days per room 0.84)
+   mean difference without-with N (h-1): -0.217, joint-day 95% CI (-0.251, -0.186)
+   ratio of summed coefficients: 0.313, CI (0.23, 0.39)
+   geometric-mean ratio: 0.310, CI (0.182, 0.411); resamples with a non-positive coefficient: 0.305
+   rooms with negative difference in every resample: share of resamples with all rooms negative = 0.944
+   between-room correlation of bootstrap differences: mean off-diagonal 0.09
+B. SDU: 3 rooms, 44 calendar days (mean share of days per room 1.00)
+   mean difference without-with N (h-1): -0.144, joint-day 95% CI (-0.242, -0.062)
+   ratio of summed coefficients: 0.871, CI (0.782, 0.943)
+   geometric-mean ratio: 0.877, CI (0.777, 0.947); resamples with a non-positive coefficient: 0.000
+   rooms with negative difference in every resample: share of resamples with all rooms negative = 0.887
+   between-room correlation of bootstrap differences: mean off-diagonal 0.20
+C. leave-one-unit-out summary (unit bootstrap, 2000)
+     exp  minutes model  units      n  skill_real  skill_lo  skill_hi  skill_phase  skill_iaaft  real_minus_phase  rp_lo  rp_hi  real_minus_iaaft  ri_lo  ri_hi  units_positive  units_real_gt_phase    rmse  rmse_pers     mae  mae_pers
+aal_looo        5   gru      6 518169       0.037     0.020     0.050        0.010       -0.020             0.027  0.016  0.037             0.057  0.048  0.068               5                    6   9.907     10.097   2.207     1.614
+aal_looo        5   hgb      6 518169       0.035     0.013     0.057        0.004       -0.016             0.031  0.013  0.051             0.052  0.034  0.075               5                    5   9.919     10.097   2.061     1.614
+aal_looo        5 ridge      6 518169       0.014     0.004     0.020        0.014        0.014            -0.000 -0.000  0.000            -0.000 -0.000  0.000               4                    4  10.025     10.097   2.168     1.614
+aal_looo       15   gru      6 518133       0.037     0.025     0.044        0.013       -0.037             0.023  0.015  0.028             0.073  0.066  0.081               6                    6  15.871     16.169   5.226     4.060
+aal_looo       15   hgb      6 518133       0.042     0.029     0.052        0.010       -0.019             0.032  0.020  0.041             0.061  0.050  0.070               6                    6  15.825     16.169   5.159     4.060
+aal_looo       15 ridge      6 518133       0.016     0.012     0.019        0.016        0.016             0.000 -0.000  0.000            -0.000 -0.000  0.000               6                    3  16.038     16.169   5.184     4.060
+aal_looo       30   gru      6 518096       0.044     0.033     0.053        0.024       -0.023             0.020  0.010  0.026             0.067  0.046  0.080               6                    5  22.016     22.512   8.879     7.075
+aal_looo       30   hgb      6 518096       0.050     0.040     0.060        0.020       -0.010             0.030  0.019  0.038             0.060  0.041  0.076               6                    6  21.939     22.512   8.803     7.075
+aal_looo       30 ridge      6 518096       0.026     0.020     0.030        0.026        0.026             0.000 -0.000  0.000             0.000 -0.000  0.000               6                    4  22.220     22.512   8.878     7.075
+aal_looo       60   gru      6 518049       0.064     0.040     0.084        0.044        0.005             0.020  0.000  0.036             0.059  0.032  0.077               6                    4  30.365     31.381  14.288    11.750
+aal_looo       60   hgb      6 518049       0.067     0.050     0.084        0.041        0.021             0.026  0.011  0.038             0.045  0.025  0.060               6                    5  30.314     31.381  14.234    11.750
+aal_looo       60 ridge      6 518049       0.049     0.037     0.057        0.049        0.049             0.000 -0.000  0.000             0.000 -0.000  0.000               6                    4  30.605     31.381  14.428    11.750
+upc_loio        5   gru     10   7046       0.312     0.180     0.372        0.255        0.223             0.058 -0.028  0.119             0.089 -0.011  0.162               8                    4  50.979     61.469  31.058    36.087
+upc_loio        5   hgb     10   7046       0.086    -0.037     0.189        0.144        0.066            -0.058 -0.159  0.065             0.020 -0.065  0.096               6                    4  58.763     61.469  35.215    36.087
+upc_loio        5 ridge     10   7046       0.323     0.216     0.391        0.283        0.238             0.041 -0.005  0.081             0.086  0.018  0.147               9                    5  50.565     61.469  30.568    36.087
+upc_loio       15   gru     10   6591       0.128     0.055     0.233        0.156        0.125            -0.027 -0.101  0.038             0.003 -0.080  0.061               7                    2 141.468    151.529  87.779    88.478
+upc_loio       15   hgb     10   6591      -0.111    -0.215     0.048        0.033       -0.050            -0.144 -0.246  0.024            -0.061 -0.178  0.095               3                    3 159.734    151.529  95.878    88.478
+upc_loio       15 ridge     10   6591       0.213     0.114     0.263        0.170        0.148             0.043 -0.043  0.107             0.065 -0.040  0.146               7                    5 134.410    151.529  82.584    88.478
+upc_loio       30   gru      8   5849       0.142     0.051     0.199        0.137        0.100             0.004 -0.124  0.061             0.042 -0.085  0.134               6                    5 231.250    249.593 151.788   148.907
+upc_loio       30   hgb      8   5849      -0.230    -0.405     0.040        0.005       -0.108            -0.234 -0.372 -0.048            -0.122 -0.259  0.119               3                    2 276.767    249.593 170.615   148.907
+upc_loio       30 ridge      8   5849       0.157     0.119     0.174        0.120        0.114             0.037 -0.060  0.104             0.043 -0.071  0.119               7                    5 229.203    249.593 151.378   148.907
+D. co-scaling slope 0.917, session-clustered 95% CI (0.584, 1.323); pairs 76, sessions 29
+E. surrogate fidelity (medians over series; Gram of 12-lag design + 15-min increment)
+  dataset world  series  median_len  windows  spectrum_rel_err  acf_max_abs_diff  ks_marginal  gram_rel_frobenius  insample_skill_real_coef  insample_skill_surrogate_coef
+Castellon phase      12        6925    42730            0.1210            0.0293       0.3029              0.0858                    0.0736                         0.0721
+Castellon iaaft      12        6925    42730            0.1018            0.0448       0.0216              0.2284                    0.0736                         0.0699
+  Aalborg phase       6       88706   518133            0.0043            0.0008       0.1878              0.0018                    0.0177                         0.0177
+  Aalborg iaaft       6       88706   518133            0.0123            0.0011       0.0003              0.0076                    0.0177                         0.0177
+      UPC phase     100          89     5568            0.0099            0.1303       0.1667              0.0634                    0.2753                         0.2366
+      UPC iaaft     100          89     5568            0.0593            0.1006       0.0105              0.0627                    0.2753                         0.2099

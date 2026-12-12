@@ -1,0 +1,1 @@
+persistence R2 at 5 min, Aalborg offices, 518169 windows (computed after the run with fc.samples on the same windows): 0.980

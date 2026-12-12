@@ -1,0 +1,30 @@
+{
+  "title": "Code and results for: Limits of CO2-based forecasting and ventilation inference in buildings: evidence from six datasets",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open",
+  "description": "Analysis code, frozen analysis plans with deviation logs, result tables, per-sample predictions and figure scripts for a study of what indoor CO2 forecasting accuracy and regression-based ventilation estimates can and cannot identify, using six public datasets. The third-party datasets are not redistributed; data/README.md lists their DOIs.",
+  "creators": [
+    {
+      "name": "Trilles, Sergio",
+      "affiliation": "Institute of New Imaging Technologies, Universitat Jaume I"
+    },
+    {
+      "name": "Ramos, Francisco",
+      "affiliation": "Institute of New Imaging Technologies, Universitat Jaume I"
+    },
+    {
+      "name": "González, Carlos",
+      "affiliation": "Institute of New Imaging Technologies, Universitat Jaume I; eHealth Centre, Universitat Oberta de Catalunya"
+    }
+  ],
+  "keywords": [
+    "indoor air quality",
+    "carbon dioxide",
+    "ventilation",
+    "forecasting",
+    "identifiability",
+    "surrogate data"
+  ]
+}

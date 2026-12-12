@@ -1,0 +1,73 @@
+                                              session                             site      ce    n    r2       a  r2_noN  rss_ratio  lam_None_v  lam0_None_v  lam_Cross  lam0_Cross  lam_SS  lam0_SS  lam_Mech  lam0_Mech
+0                      20211119_ETSEIB_10.15_20211119                           ETSEIB  420.00  133  0.74   38.29    0.72       1.10       -0.14        -0.88       3.33        2.34    0.90    -0.43       NaN        NaN
+1                       20211119_ETSEIB_LS.4_20211119                           ETSEIB  420.00   92  0.42   37.38   -0.00       1.72         NaN          NaN        NaN         NaN     NaN      NaN      1.43      -0.03
+2                       20211123_ETSEIB_LS.4_20211123                           ETSEIB  420.00  164  0.03   14.71    0.01       1.02         NaN          NaN        NaN         NaN     NaN      NaN      0.74      -0.23
+3                      20211124_ETSEIB_10.15_20211124                           ETSEIB  420.00  268  0.74   53.60    0.63       1.42        0.68        -0.59       8.17        5.50     NaN      NaN       NaN        NaN
+4                      20211126_ETSEIB_10.15_20211126                           ETSEIB  420.00  110  0.74  102.91    0.26       2.87        2.44        -0.98        NaN         NaN    8.45     2.59       NaN        NaN
+5                       20211126_ETSEIB_LS.4_20211126                           ETSEIB  420.00   98  0.08    9.30   -0.07       1.17         NaN          NaN        NaN         NaN     NaN      NaN      0.80      -0.25
+6                       20211130_ETSEIB_LS.4_20211130                           ETSEIB  420.00   66  0.45   81.35   -0.00       1.84         NaN          NaN        NaN         NaN     NaN      NaN      3.83      -0.06
+7                      20211201_ETSEIB_10.15_20211201                           ETSEIB  420.00  142  0.53   92.45    0.24       1.59        1.32        -0.65       8.66        4.07    5.49     1.50       NaN        NaN
+8                    20211214_ESEAAT_TR1.208_20211214                           ESEAAT  420.00  117  0.82   52.16    0.44       3.17        1.71        -0.72       3.06        2.44    5.24     1.79       NaN        NaN
+9                           20211222_FNB_A12_20211222                              FNB  420.00   96  0.24    8.75    0.00       1.31         NaN          NaN       1.83        0.03     NaN      NaN       NaN        NaN
+10           20220204_Escola Gaia_Bacho kira_20220204                      Escola Gaia  420.00   58  0.66  164.52    0.21       2.35         NaN          NaN       7.46        0.21    5.75    -0.56       NaN        NaN
+11               20220204_Escola Gaia_Kebara_20220204                      Escola Gaia  420.00   72  0.31   57.44    0.02       1.41         NaN          NaN       1.32       -0.45    0.75    -0.65       NaN        NaN
+12         20220301_Escola Vall de Palau_3rA_20220301             Escola Vall de Palau  420.00   53  0.05    8.72    0.00       1.05         NaN          NaN       0.61        0.13     NaN      NaN       NaN        NaN
+13         20220301_Escola Vall de Palau_3rB_20220301             Escola Vall de Palau  420.00   61  0.92   68.21    0.11      10.66         NaN          NaN       2.70        0.72    0.78    -1.14       NaN        NaN
+14  20220303_Institut Escola Pere Lliscat_3A_20220303     Institut Escola Pere Lliscat  420.00  102  0.45   50.91   -0.00       1.83         NaN          NaN       2.98       -0.10     NaN      NaN       NaN        NaN
+15                      20220307_Escola St Julia_4to_                  Escola St Julia  420.00  431  0.16   30.64    0.00       1.18         NaN          NaN       1.15       -0.09     NaN      NaN       NaN        NaN
+16          20220307_Escola St Julia_4to_4to_20220307                  Escola St Julia  420.00  433  0.35   29.56    0.07       1.43         NaN          NaN       1.78        0.43    0.68    -0.36       NaN        NaN
+17                       20220307_Escola St Julia_P4_                  Escola St Julia  420.00  228  0.09    9.23    0.04       1.06         NaN          NaN       1.69        0.69     NaN      NaN       NaN        NaN
+18          20220308_Escola Bressol Joan Montllor_A1_     Escola Bressol Joan Montllor  420.00  164  0.51   54.50    0.09       1.87         NaN          NaN       1.90        0.08    1.27    -1.12       NaN        NaN
+19          20220308_Escola Bressol Joan Montllor_A2_     Escola Bressol Joan Montllor  420.00  156 -0.04    0.54   -0.04       1.00         NaN          NaN        NaN         NaN   -0.19    -0.21       NaN        NaN
+20            20220310_Escola Lola Anglada_A_20220310              Escola Lola Anglada  420.00   51  0.55   43.08   -2.39       7.61       -0.45        -1.60        NaN         NaN   -0.19    -1.50       NaN        NaN
+21            20220310_Escola Lola Anglada_B_20220310              Escola Lola Anglada  420.00   56  0.00  -14.46   -0.02       1.02         NaN          NaN        NaN         NaN   -0.60     0.39       NaN        NaN
+22                     20220311_ETSEIB_10.15_20220311                           ETSEIB  420.00   95  0.04  -11.93   -0.00       1.04         NaN          NaN      -0.81        0.09     NaN      NaN       NaN        NaN
+23                      20220314_Escola Catalunya_A1_                 Escola Catalunya  420.00  423  0.04   14.40   -0.00       1.05         NaN          NaN       0.63        0.03    0.72     0.03       NaN        NaN
+24                      20220314_Escola Catalunya_A2_                 Escola Catalunya  420.00  412  0.79   88.88    0.33       3.24        0.45        -0.64       2.19        1.52    1.12     0.00       NaN        NaN
+25                       20220315_Institut Xalest_A1_                  Institut Xalest  420.00  435  0.32   62.35    0.13       1.27         NaN          NaN       1.94        0.62    0.13    -0.59       NaN        NaN
+26                       20220315_Institut Xalest_A2_                  Institut Xalest  420.00  418  0.40   46.20    0.25       1.26         NaN          NaN       3.73        2.51    0.60    -0.49       NaN        NaN
+27                        20220321_Escola Roureda_A1_                   Escola Roureda  420.00  445  0.35   40.68    0.01       1.52         NaN          NaN       2.16        0.09    2.77    -0.20       NaN        NaN
+28                        20220321_Escola Roureda_A2_                   Escola Roureda  420.00  440  0.01    7.23    0.00       1.01       -0.58        -0.71       0.74        0.11    0.37    -0.02       NaN        NaN
+29       20220322_Escola Bressol Vapor Buxeda Nou_A1_  Escola Bressol Vapor Buxeda Nou  420.00  454  0.55   96.11    0.16       1.84        0.98        -0.88       4.22        3.02    1.79    -0.10       NaN        NaN
+30       20220322_Escola Bressol Vapor Buxeda Nou_A2_  Escola Bressol Vapor Buxeda Nou  420.00  465  0.54   62.31    0.01       2.14         NaN          NaN       2.10        0.49    1.29    -0.02       NaN        NaN
+31  20220331_Institut Escola Pere Lliscat_1B_20220331     Institut Escola Pere Lliscat  420.00   53  0.27   -6.45    0.22       1.06         NaN          NaN        NaN         NaN    1.34     2.13       NaN        NaN
+32                   20220505_FNB_E001 (AI2)_20220505                              FNB  420.00  108  0.08    8.23   -0.00       1.09         NaN          NaN       1.05       -0.07     NaN      NaN       NaN        NaN
+33                        20220509_FNB_1_A23_20220509                              FNB  420.00  119  0.10    2.17    0.10       1.00         NaN          NaN       0.98        0.86    0.27    -0.09       NaN        NaN
+34                        20220509_FNB_2_A23_20220509                              FNB  420.00  131  0.30   63.87   -0.04       1.49         NaN          NaN       2.94       -0.22     NaN      NaN       NaN        NaN
+35                     20220511_ETSEIB_10.15_20220511                           ETSEIB  402.79  110  0.05    3.25    0.03       1.02         NaN          NaN        NaN         NaN    3.70     1.58       NaN        NaN
+36                   20220525_ETSEIB_10.15_1_20220525                           ETSEIB  419.52  211  0.08   -0.91    0.08       1.00         NaN          NaN       1.80        1.87   -0.15    -0.09       NaN        NaN
+37                   20220525_ETSEIB_10.15_a_20220525                           ETSEIB  415.75  104  0.51    7.79    0.50       1.03         NaN          NaN       2.19        1.62   -1.88    -2.22       NaN        NaN
+38                   20220525_ETSEIB_10.15_b_20220525                           ETSEIB  420.00  100  0.01  -14.66   -0.00       1.01         NaN          NaN        NaN         NaN   -0.99     0.04       NaN        NaN
+39                   20220527_ETSEIB_10.15_1_20220527                           ETSEIB  420.00  110  0.15   89.06   -0.02       1.20         NaN          NaN        NaN         NaN    3.27    -0.22       NaN        NaN
+40                   20220527_ETSEIB_10.15_2_20220527                           ETSEIB  420.00   75  0.79   37.98    0.70       1.42         NaN          NaN       4.45        2.55   -0.11    -1.14       NaN        NaN
+41                       20220620_ETSEIB_0.3_20220620                           ETSEIB  398.42  184  0.07    4.03   -0.00       1.08         NaN          NaN       1.45        0.01     NaN      NaN       NaN        NaN
+
+[C_e rule = main] eligible sessions 42 (sites 13)
+  X2a admissible (a>0 and all lambda>0): 31/42 = 0.74;  a>0: 0.88
+  X2b ordered pairs: 32/35 = 0.91; one-sided binomial p = 0.000
+  X2c implied volume (m3), sessions with a>0: median 398, IQR 260-1756, range 98-30050
+  X2d residual sum of squares without N / with N: median 1.27; R2 with N median 0.31, without 0.02
+     lambda None_v: with N median 0.68 (n=9), without N median -0.72, negative with N: 3, without: 9
+     lambda SS: with N median 0.77 (n=28), without N median -0.15, negative with N: 7, without: 19
+     lambda Cross: with N median 2.02 (n=30), without N median 0.46, negative with N: 1, without: 5
+     lambda Mech: with N median 1.11 (n=4)
+
+[C_e rule = c400] eligible sessions 42 (sites 13)
+  X2a admissible (a>0 and all lambda>0): 32/42 = 0.76;  a>0: 0.86
+  X2b ordered pairs: 32/35 = 0.91; one-sided binomial p = 0.000
+  X2c implied volume (m3), sessions with a>0: median 380, IQR 250-1359, range 96-6791
+  X2d residual sum of squares without N / with N: median 1.27; R2 with N median 0.31, without 0.02
+     lambda None_v: with N median 0.70 (n=9), without N median -0.70, negative with N: 3, without: 9
+     lambda SS: with N median 0.76 (n=28), without N median -0.14, negative with N: 6, without: 19
+     lambda Cross: with N median 1.95 (n=30), without N median 0.43, negative with N: 1, without: 5
+     lambda Mech: with N median 1.18 (n=4)
+
+[C_e rule = min] eligible sessions 42 (sites 13)
+  X2a admissible (a>0 and all lambda>0): 32/42 = 0.76;  a>0: 0.88
+  X2b ordered pairs: 33/35 = 0.94; one-sided binomial p = 0.000
+  X2c implied volume (m3), sessions with a>0: median 527, IQR 319-2866, range 161-143294
+  X2d residual sum of squares without N / with N: median 1.26; R2 with N median 0.31, without 0.01
+     lambda None_v: with N median 0.63 (n=9), without N median -0.91, negative with N: 2, without: 9
+     lambda SS: with N median 0.71 (n=28), without N median -0.17, negative with N: 7, without: 19
+     lambda Cross: with N median 2.12 (n=30), without N median 0.66, negative with N: 1, without: 5
+     lambda Mech: with N median 2.81 (n=4)

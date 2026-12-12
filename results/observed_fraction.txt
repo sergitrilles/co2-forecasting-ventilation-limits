@@ -1,0 +1,9 @@
+   room baseline   n  days  pred_median  obs_median    phi     lo     hi
+ROBOD 3      p02 148  13.0       18.534      49.787  2.437  1.074  3.964
+ROBOD 3 measured 148  13.0       18.534       2.530  0.790 -1.057  2.803
+ROBOD 4      p02   0   NaN          NaN         NaN    NaN    NaN    NaN
+ROBOD 4 measured   0   NaN          NaN         NaN    NaN    NaN    NaN
+ROBOD 5      p02 233  13.0       17.034      11.788  0.842  0.534  1.259
+ROBOD 5 measured 233  13.0       17.034     -61.007 -3.224 -3.801 -2.673
+  Aalto      p02 385  18.0      368.996     408.661  1.145  1.068  1.225
+  Aalto measured  46   3.0      553.365     627.983  1.192  1.110  1.671

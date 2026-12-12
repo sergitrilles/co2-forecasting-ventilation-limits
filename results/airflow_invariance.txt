@@ -1,0 +1,13 @@
+UPC sensor pairs n=76 (29 sessions): median |log a-ratio| = 0.335 (factor 1.40); median |log (lambda/a)-ratio| = 0.168 (factor 1.18); ratio of dispersions 2.00 [95% 1.11, 3.76]
+      variants   a_cv  lam_cv    Qd_med  Qd_cv  Q_damper_main_m3h  Q_damper_main_Ls  Q_open_main_m3h
+room                                                                                                
+1.0         13  0.603   0.764  6207.643  2.133           6207.643          1724.345         3554.978
+2.0         16  0.215   0.219  5431.452  0.395           5193.753          1442.709         4402.214
+3.0         16  0.120   0.137  4805.883  0.207           4661.798          1294.944         3282.623
+variants with lag 0 only:
+      count     min     50%     max
+room                               
+1.0     8.0  -701.0  5416.0  7735.0
+2.0     8.0  2233.0  5235.0  6084.0
+3.0     8.0  2960.0  4637.0  4876.0
+Aalborg implied damper airflow (m3/h, g=5.2 mL/s at 295 K): [214.0, 35.0, 95.0, 293.0, 141.0, 85.0]

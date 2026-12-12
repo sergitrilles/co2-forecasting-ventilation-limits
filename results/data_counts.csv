@@ -1,0 +1,30 @@
+,0
+cast_records,73459
+cast_dup_slots,582
+cast_grid_slots,84068
+cast_valid_slots,72877
+cast_coverage_min_max,"(0.648, 0.947)"
+cast_disc_slots,50435
+cast_conf_slots,33201
+cast_below350,186
+cast_max,1989
+upc_rows_raw,11085
+upc_sessions_raw,55
+upc_CO2C1_rescaled,176
+upc_CO2C1_valid_raw,6465
+upc_CO2C2_rescaled,176
+upc_CO2C2_valid_raw,9078
+upc_CO2D_rescaled,0
+upc_CO2D_valid_raw,6374
+upc_rows_clean,10935
+upc_sessions_clean,53
+upc_segments,66
+upc_sites,14
+upc_dropped_duplicates,2
+upc_co2_valid_share,0.945
+upc_occ_valid_share,0.887
+upc_session_minutes_median_min_max,"(128, 24, 820)"
+aal_rows_per_room,88706
+aal_co2_valid_share,"[0.997, 0.997, 0.997, 0.991, 0.999, 0.997]"
+aal_N_valid_share,"[0.551, 0.461, 0.663, 0.604, 0.556, 0.569]"
+aal_both_valid_share,"[0.55, 0.46, 0.662, 0.603, 0.555, 0.567]"

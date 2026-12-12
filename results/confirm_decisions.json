@@ -1,0 +1,8 @@
+{
+ "C1_holds": false,
+ "C1_not_rejected": true,
+ "C2_not_rejected": true,
+ "C3_holds": true,
+ "C3_rejected": false,
+ "C4_holds": true
+}

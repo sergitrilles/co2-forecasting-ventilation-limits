@@ -1,0 +1,79 @@
+sessions with >=2 sensors and positive a: 29 | sessions in table: 36
+max/min ratio of a across sensors within a session: median 1.71, IQR 1.26-2.55, share > 1.5: 0.55, share > 2: 0.38
+paired sessions with both sides: 5; median a(window)/a(door) = 1.53; window higher in 3/5
+sessions with >=2 labels and >=2 sensors: 19; same ordering of air-change rates across all sensors: 16/19
+                                          session                            site sensor  position   n      a  lam_None_v  lam_Cross  lam_SS  lam_Mech    side
+                   20211119_ETSEIB_10.15_20211119                          ETSEIB     C1       NaN 133  10.79       -0.63       2.02    0.39       NaN unknown
+                   20211119_ETSEIB_10.15_20211119                          ETSEIB     C2       NaN 133  61.85        0.21       4.60    1.30       NaN unknown
+                    20211119_ETSEIB_LS.4_20211119                          ETSEIB     C1       NaN  92  54.68         NaN        NaN     NaN      2.03 unknown
+                    20211119_ETSEIB_LS.4_20211119                          ETSEIB     C2       NaN  92  15.92         NaN        NaN     NaN      0.60 unknown
+                    20211123_ETSEIB_LS.4_20211123                          ETSEIB     C1       NaN 164  28.79         NaN        NaN     NaN      1.75 unknown
+                    20211123_ETSEIB_LS.4_20211123                          ETSEIB     C2       NaN 164 -22.39         NaN        NaN     NaN     -1.66 unknown
+                   20211124_ETSEIB_10.15_20211124                          ETSEIB     C1       1.0 268  54.59        0.83       8.75     NaN       NaN  window
+                   20211124_ETSEIB_10.15_20211124                          ETSEIB     C2       3.0 268  50.31        0.50       7.48     NaN       NaN  window
+                   20211126_ETSEIB_10.15_20211126                          ETSEIB     C1       2.0 119 158.96        4.39        NaN   14.25       NaN  window
+                   20211126_ETSEIB_10.15_20211126                          ETSEIB     C2       6.0 119  55.99        0.53        NaN    4.82       NaN    door
+                    20211126_ETSEIB_LS.4_20211126                          ETSEIB     C1       NaN  98  11.12         NaN        NaN     NaN      1.00 unknown
+                    20211126_ETSEIB_LS.4_20211126                          ETSEIB     C2       NaN  98   7.53         NaN        NaN     NaN      0.59 unknown
+                    20211130_ETSEIB_LS.4_20211130                          ETSEIB     C1       NaN  65  77.51         NaN        NaN     NaN      3.73 unknown
+                    20211130_ETSEIB_LS.4_20211130                          ETSEIB     C2       NaN  65  65.41         NaN        NaN     NaN      3.11 unknown
+                   20211201_ETSEIB_10.15_20211201                          ETSEIB     C1       2.0 140  84.69        1.19       8.21    5.13       NaN  window
+                   20211201_ETSEIB_10.15_20211201                          ETSEIB     C2       2.0 140  79.87        0.97       8.04    4.46       NaN  window
+                   20211201_ETSEIB_10.15_20211201                          ETSEIB      D       5.0 140 110.76        1.70       9.30    7.00       NaN    door
+                 20211214_ESEAAT_TR1.208_20211214                          ESEAAT     C1       2.0 113  51.52        1.51       2.63    5.40       NaN  window
+                 20211214_ESEAAT_TR1.208_20211214                          ESEAAT     C2       2.0 113  38.43        0.59       2.75    4.05       NaN  window
+                 20211214_ESEAAT_TR1.208_20211214                          ESEAAT      D       5.0 113  72.24        3.10       4.18    6.89       NaN    door
+                        20211222_FNB_A12_20211222                             FNB     C1       NaN  92   1.52         NaN       0.09     NaN       NaN unknown
+                        20211222_FNB_A12_20211222                             FNB     C2       NaN  92   4.72         NaN       0.90     NaN       NaN unknown
+                        20211222_FNB_A12_20211222                             FNB      D       NaN  92  13.32         NaN       2.72     NaN       NaN unknown
+             20220204_Escola Gaia_Kebara_20220204                     Escola Gaia     C1       4.0  68  45.36         NaN       1.20    0.43       NaN    door
+             20220204_Escola Gaia_Kebara_20220204                     Escola Gaia     C2       6.0  68  55.49         NaN       1.13    0.87       NaN    door
+             20220204_Escola Gaia_Kebara_20220204                     Escola Gaia      D       2.0  68  77.36         NaN       1.77    1.06       NaN  window
+20220303_Institut Escola Pere Lliscat_3A_20220303    Institut Escola Pere Lliscat     C1       6.0 102  46.36         NaN       2.89     NaN       NaN    door
+20220303_Institut Escola Pere Lliscat_3A_20220303    Institut Escola Pere Lliscat     C2       6.0 102  53.69         NaN       2.96     NaN       NaN    door
+                    20220307_Escola St Julia_4to_                 Escola St Julia     C2       NaN 205  66.38         NaN       2.22     NaN       NaN unknown
+                    20220307_Escola St Julia_4to_                 Escola St Julia      D       NaN 205 126.09         NaN       4.88     NaN       NaN unknown
+        20220307_Escola St Julia_4to_4to_20220307                 Escola St Julia     C1       NaN 426  21.13         NaN       1.29    0.05       NaN unknown
+        20220307_Escola St Julia_4to_4to_20220307                 Escola St Julia     C2       NaN 426  24.47         NaN       1.72    0.28       NaN unknown
+        20220307_Escola St Julia_4to_4to_20220307                 Escola St Julia      D       NaN 426  30.51         NaN       1.36    1.03       NaN unknown
+                     20220307_Escola St Julia_P4_                 Escola St Julia     C1       NaN 223   3.70         NaN       0.73     NaN       NaN unknown
+                     20220307_Escola St Julia_P4_                 Escola St Julia     C2       NaN 223   1.07         NaN       0.59     NaN       NaN unknown
+                     20220307_Escola St Julia_P4_                 Escola St Julia      D       NaN 223   7.67         NaN       1.24     NaN       NaN unknown
+        20220308_Escola Bressol Joan Montllor_A1_    Escola Bressol Joan Montllor     C2       NaN  74 131.08         NaN       4.74     NaN       NaN unknown
+        20220308_Escola Bressol Joan Montllor_A1_    Escola Bressol Joan Montllor      D       NaN  74 148.67         NaN       4.96     NaN       NaN unknown
+        20220308_Escola Bressol Joan Montllor_A2_    Escola Bressol Joan Montllor     C2       NaN  71   3.00         NaN        NaN   -0.24       NaN unknown
+        20220308_Escola Bressol Joan Montllor_A2_    Escola Bressol Joan Montllor      D       NaN  71 -39.53         NaN        NaN   -0.93       NaN unknown
+                   20220311_ETSEIB_10.15_20220311                          ETSEIB     C1       1.0  91 -12.74         NaN      -0.94     NaN       NaN  window
+                   20220311_ETSEIB_10.15_20220311                          ETSEIB     C2       3.0  91  -8.47         NaN      -0.54     NaN       NaN  window
+                   20220311_ETSEIB_10.15_20220311                          ETSEIB      D       5.0  91 -15.33         NaN      -0.93     NaN       NaN    door
+                    20220314_Escola Catalunya_A1_                Escola Catalunya     C1       NaN 176   3.97         NaN      -0.28    0.19       NaN unknown
+                    20220314_Escola Catalunya_A1_                Escola Catalunya      D       NaN 176  10.13         NaN      -0.02    0.94       NaN unknown
+                    20220314_Escola Catalunya_A2_                Escola Catalunya     C2       NaN 210  98.87         NaN       2.44    1.63       NaN unknown
+                    20220314_Escola Catalunya_A2_                Escola Catalunya      D       NaN 210 115.81         NaN       1.86    2.29       NaN unknown
+                     20220315_Institut Xalest_A1_                 Institut Xalest     C1       NaN 182  91.56         NaN       1.76   -0.05       NaN unknown
+                     20220315_Institut Xalest_A1_                 Institut Xalest      D       NaN 182 208.01         NaN       4.48    1.80       NaN unknown
+                     20220315_Institut Xalest_A2_                 Institut Xalest     C2       NaN 150  80.37         NaN       3.90    1.11       NaN unknown
+                     20220315_Institut Xalest_A2_                 Institut Xalest      D       NaN 150  37.74         NaN       0.76    0.38       NaN unknown
+                      20220321_Escola Roureda_A1_                  Escola Roureda     C2       NaN 439  24.37         NaN       1.27    1.02       NaN unknown
+                      20220321_Escola Roureda_A1_                  Escola Roureda      D       NaN 439  37.10         NaN       1.75    2.72       NaN unknown
+                      20220321_Escola Roureda_A2_                  Escola Roureda     C2       NaN 424  13.26       -0.24       1.44    0.63       NaN unknown
+                      20220321_Escola Roureda_A2_                  Escola Roureda      D       NaN 424  -3.21       -0.86      -0.14   -0.01       NaN unknown
+     20220322_Escola Bressol Vapor Buxeda Nou_A1_ Escola Bressol Vapor Buxeda Nou     C2       NaN 448  66.58         NaN       4.30    1.11       NaN unknown
+     20220322_Escola Bressol Vapor Buxeda Nou_A1_ Escola Bressol Vapor Buxeda Nou      D       NaN 448 125.62         NaN       3.53    2.44       NaN unknown
+     20220322_Escola Bressol Vapor Buxeda Nou_A2_ Escola Bressol Vapor Buxeda Nou     C2       NaN 463  55.34         NaN       2.16    1.17       NaN unknown
+     20220322_Escola Bressol Vapor Buxeda Nou_A2_ Escola Bressol Vapor Buxeda Nou      D       NaN 463  69.63         NaN       2.04    1.40       NaN unknown
+20220331_Institut Escola Pere Lliscat_1B_20220331    Institut Escola Pere Lliscat     C1       6.0  62 -10.70         NaN        NaN   -0.01       NaN    door
+20220331_Institut Escola Pere Lliscat_1B_20220331    Institut Escola Pere Lliscat     C2       3.0  62  -1.66         NaN        NaN    2.78       NaN  window
+                      20220509_FNB_1_A23_20220509                             FNB     C1       NaN 119   5.93         NaN       1.02    0.88       NaN unknown
+                      20220509_FNB_1_A23_20220509                             FNB     C2       NaN 119   2.61         NaN       0.63    0.41       NaN unknown
+                      20220509_FNB_1_A23_20220509                             FNB      D       NaN 119  -3.10         NaN       1.15   -0.62       NaN unknown
+                      20220509_FNB_2_A23_20220509                             FNB     C1       NaN 131  70.79         NaN       3.15     NaN       NaN unknown
+                      20220509_FNB_2_A23_20220509                             FNB     C2       NaN 131  55.49         NaN       2.64     NaN       NaN unknown
+                   20220511_ETSEIB_10.15_20220511                          ETSEIB     C1       2.0 107   1.77         NaN        NaN    1.04       NaN  window
+                   20220511_ETSEIB_10.15_20220511                          ETSEIB     C2       2.0 107   1.76         NaN        NaN    0.83       NaN  window
+                   20220511_ETSEIB_10.15_20220511                          ETSEIB      D       5.0 107   0.61         NaN        NaN    1.05       NaN    door
+                 20220525_ETSEIB_10.15_1_20220525                          ETSEIB     C1       NaN 202  -4.50         NaN       1.39   -0.38       NaN unknown
+                 20220525_ETSEIB_10.15_1_20220525                          ETSEIB     C2       NaN 202  -0.59         NaN       2.18   -0.20       NaN unknown
+                 20220525_ETSEIB_10.15_1_20220525                          ETSEIB      D       NaN 202   0.41         NaN       2.06   -0.02       NaN unknown
+                 20220525_ETSEIB_10.15_a_20220525                          ETSEIB     C1       NaN  92  10.32         NaN       2.68   -1.68       NaN unknown
+                 20220525_ETSEIB_10.15_a_20220525                          ETSEIB     C2       NaN  92  11.83         NaN       3.28   -2.00  

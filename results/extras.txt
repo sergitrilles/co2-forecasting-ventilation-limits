@@ -1,0 +1,59 @@
+A. naive baselines (skill over persistence)
+ test   h    n  skill_seasonal_naive  skill_climatology
+  VA   5 9146               -10.565            -10.792
+  VA  15 9134                -2.191             -2.153
+  VA  30 9103                -0.626             -0.557
+  VA  60 9093                 0.084              0.120
+  VA 120 9012                 0.282              0.271
+  VF   5 8234               -17.771            -31.620
+  VF  15 8221                -3.974             -7.502
+  VF  30 8199                -1.271             -2.809
+  VF  60 8125                -0.362             -1.186
+  VF 120 8087                 0.105             -0.552
+
+B. skill by timetable regime (cross-school, trained on real)
+ model   h  occ       n  skill  share_of_persistence_error
+  gru   5  0.0 16551.0  0.110                       0.346
+  gru   5  1.0  1870.0 -0.005                       0.654
+  gru  15  0.0 16520.0  0.137                       0.324
+  gru  15  1.0  1865.0  0.049                       0.676
+  gru  30  0.0 16457.0  0.135                       0.341
+  gru  30  1.0  1868.0  0.081                       0.659
+  gru  60  0.0 16394.0  0.136                       0.437
+  gru  60  1.0  1840.0  0.283                       0.563
+  gru 120  0.0 16266.0  0.125                       0.589
+  gru 120  1.0  1826.0  0.500                       0.411
+  hgb   5  0.0 16551.0  0.054                       0.346
+  hgb   5  1.0  1870.0 -0.026                       0.654
+  hgb  15  0.0 16520.0  0.039                       0.324
+  hgb  15  1.0  1865.0  0.004                       0.676
+  hgb  30  0.0 16457.0  0.049                       0.341
+  hgb  30  1.0  1868.0  0.032                       0.659
+  hgb  60  0.0 16394.0  0.099                       0.437
+  hgb  60  1.0  1840.0  0.171                       0.563
+  hgb 120  0.0 16266.0 -0.006                       0.589
+  hgb 120  1.0  1826.0  0.305                       0.411
+ridge   5  0.0 16551.0  0.066                       0.346
+ridge   5  1.0  1870.0 -0.002                       0.654
+ridge  15  0.0 16520.0  0.117                       0.324
+ridge  15  1.0  1865.0  0.043                       0.676
+ridge  30  0.0 16457.0  0.153                       0.341
+ridge  30  1.0  1868.0  0.121                       0.659
+ridge  60  0.0 16394.0  0.149                       0.437
+ridge  60  1.0  1840.0  0.299                       0.563
+ridge 120  0.0 16266.0  0.140                       0.589
+ridge 120  1.0  1826.0  0.589                       0.411
+
+C. Wilson intervals
+                                      item  k  n  prop    lo    hi
+           UPC admissible estimates 31/42 31 42 0.738 0.589 0.847
+                  UPC ordered pairs 32/35 32 35 0.914 0.776 0.970
+         UPC sensor order agreement 16/19 16 19 0.842 0.624 0.945
+  UPC unventilated negative without N 9/9  9  9 1.000 0.701 1.000
+UPC single-sided negative without N 19/28 19 28 0.679 0.493 0.821
+        UPC cross negative without N 5/30  5 30 0.167 0.073 0.336
+            DCV rooms lower without N 9/9  9  9 1.000 0.701 1.000
+  DCV rooms damper effect CI>0 with N 8/9  8  9 0.889 0.565 0.980
+
+D1. per-room real-minus-noise at 60 min, Holm across 36 tests: significant after adjustment -> {'gru': '3 positive, 1 negative', 'hgb': '2 positive, 2 negative'}
+D2. feedback contrasts, Holm across 9 rooms: significant: 6 /9 -> [{'room': 'office A', 'diff': -0.1639, 'p': 0.0, 'p_holm': 0.0}, {'room': 'office B', 'diff': -0.0372, 'p': 0.1048, 'p_holm': 0.3145}, {'room': 'office C', 'diff': -0.2692, 'p': 0.0, 'p_holm': 0.0}, {'room': 'office D', 'diff': -0.301, 'p': 0.0, 'p_holm': 0.0}, {'room': 'office E', 'diff': -0.4434, 'p': 0.0, 'p_holm': 0.0}, {'room': 'office F', 'diff': -0.0893, 'p': 0.0003, 'p_holm': 0.0016}, {'room': 'SDU 1', 'diff': -0.061, 'p': 0.1681, 'p_holm': 0.3145}, {'room': 'SDU 2', 'diff': -0.1006, 'p': 0.1425, 'p_holm': 0.3145}, {'room': 'SDU 3', 'diff': -0.2702, 'p': 0.0004, 'p_holm': 0.0016}]

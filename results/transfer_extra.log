@@ -1,0 +1,1270 @@
+device cuda
+{"exp": "ext_iaaft_upc", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "skill": 0.1875}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "skill": -0.0796}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "skill": 0.1508}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "skill": -0.0621}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "skill": 0.2086}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "skill": -0.0588}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "skill": 0.1964}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "skill": -0.0841}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "skill": 0.1846}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "skill": -0.0482}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "skill": 0.2264}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "skill": -0.0828}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "skill": 0.1827}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "skill": -0.0774}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "skill": 0.1655}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "skill": -0.0578}
+{"exp": "ext_iaaft_upc", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "skill": 0.2039}
+{"exp": "ext_iaaft_aal", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "skill": -0.0754}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "skill": 0.1418}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "skill": -0.1445}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "skill": 0.1261}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "skill": -0.1163}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "skill": 0.132}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "skill": -0.0974}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "skill": 0.1506}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "skill": -0.1486}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "skill": 0.1079}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "skill": -0.1098}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "skill": 0.1461}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "skill": -0.1335}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "skill": 0.1332}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "skill": -0.1203}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "skill": 0.1025}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "skill": -0.1242}
+{"exp": "ext_iaaft_upc", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "skill": 0.1073}
+{"exp": "ext_iaaft_aal", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "skill": -0.0819}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "skill": 0.1179}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "skill": -0.2499}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "skill": 0.054}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "skill": -0.0966}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "skill": 0.0873}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "skill": -0.125}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "skill": 0.129}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "skill": -0.2302}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "skill": 0.1014}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "skill": -0.1631}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "skill": 0.1059}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "skill": -0.2243}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "skill": 0.1141}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "skill": -0.1897}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "skill": 0.004}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "skill": -0.162}
+{"exp": "ext_iaaft_upc", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "skill": 0.0469}
+{"exp": "ext_iaaft_aal", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "skill": -0.1923}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "skill": 0.1946}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "skill": -0.4009}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "skill": 0.1439}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "skill": -0.1449}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "skill": 0.2106}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "skill": -0.234}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "skill": 0.204}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "skill": -0.3414}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "skill": 0.1976}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "skill": -0.1576}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "skill": 0.1934}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "skill": -0.2228}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "skill": 0.1994}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "skill": -0.3075}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "skill": 0.1234}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "skill": -0.2308}
+{"exp": "ext_iaaft_upc", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "skill": 0.1663}
+{"exp": "ext_iaaft_aal", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "skill": -0.1351}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "ESEAAT", "skill": 0.1513}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "ESEAAT", "skill": -0.0581}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "ESEAAT", "skill": 0.0358}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "ESEAAT", "skill": 0.0536}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "ESEAAT", "skill": 0.0471}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": 0.1916}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": -0.0431}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": 0.132}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": 0.1786}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": -0.0082}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": 0.0971}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": 0.1743}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": 0.1269}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": 0.078}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": 0.1452}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": -0.0578}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": 0.0959}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": 0.1417}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": -0.238}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": 0.077}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": 0.1427}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": 0.1145}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": 0.0762}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.2437}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.1987}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.273}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "ETSEIB", "skill": 0.2615}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "ETSEIB", "skill": 0.2606}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.2377}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.1605}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.2586}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.2449}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.0774}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.2558}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.2397}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.0801}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.245}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2235}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.1974}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2415}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2113}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2171}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2168}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.2181}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.1692}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.2317}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1238}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.3354}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1499}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1474}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1494}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1481}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1222}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1876}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1531}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.0973}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1883}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1498}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1412}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1814}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.151}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.06}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1964}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1437}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1738}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1889}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1518}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1269}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1854}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.3944}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.2774}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2867}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2932}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2732}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.3331}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0639}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2989}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.3507}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0117}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.327}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.3334}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0518}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2598}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2907}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.1624}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.272}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2893}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.2194}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2259}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.3099}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0436}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.237}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.4288}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.066}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.4125}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Escola Catalunya", "skill": 0.402}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Escola Catalunya", "skill": 0.3884}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.3307}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.3147}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.2217}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.3263}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.1855}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.2333}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.2961}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.2099}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.2351}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.2287}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": -0.1647}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.1421}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.2319}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.0453}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.1972}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.2474}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": -0.0086}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.1996}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": 0.052}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.2058}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.0036}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Escola Roureda", "skill": 0.0012}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Escola Roureda", "skill": -0.0097}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.1107}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.0365}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.0972}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.1237}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.0388}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.0946}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.1247}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.0135}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.1021}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.1056}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.0194}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.1079}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.102}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.0123}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.1046}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1128}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.0602}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1098}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.3204}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.4182}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.3021}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Escola St Julia", "skill": 0.3029}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Escola St Julia", "skill": 0.2936}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.2706}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.2228}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.3117}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.2724}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.1364}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.2917}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2758}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2659}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2923}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.2411}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.204}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.2577}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.2378}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.2399}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.2775}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.2421}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.2913}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.2592}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "FNB", "skill": -0.4529}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "FNB", "skill": -0.154}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "FNB", "skill": -0.3045}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "FNB", "skill": -0.3136}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "FNB", "skill": -0.3054}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.284}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.2263}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.2885}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.2968}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.1881}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.3017}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.2786}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.1835}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.2518}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -0.2774}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -0.4859}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -0.3139}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -0.2374}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -0.5201}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -0.2816}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -0.2929}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -0.82}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -0.2275}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2532}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.1531}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2423}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2603}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2485}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.3011}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2239}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2968}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2914}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.3169}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2752}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.3}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.0953}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2941}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.294}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2452}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2743}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2953}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.0844}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2861}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2668}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.0912}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2917}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.385}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.0478}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.4051}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "Institut Xalest", "skill": 0.3982}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "Institut Xalest", "skill": 0.3995}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.3503}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.1721}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.3394}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.3545}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.1317}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.3377}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.346}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.1189}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.3223}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.3127}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.0265}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.314}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.2986}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.0321}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.2981}
+{"exp": "upc_loio", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.3077}
+{"exp": "upc_loio", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.185}
+{"exp": "upc_loio", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.3052}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "ESEAAT", "skill": -0.1931}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "ESEAAT", "skill": -0.7663}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "ESEAAT", "skill": -0.2425}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "ESEAAT", "skill": -0.2409}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "ESEAAT", "skill": -0.296}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": -0.0032}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": -0.3558}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "ESEAAT", "skill": -0.1106}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": -0.0323}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": -0.212}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "ESEAAT", "skill": -0.126}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": -0.0166}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": -0.1897}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "ESEAAT", "skill": -0.1295}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": 0.0073}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": -0.2366}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "ESEAAT", "skill": -0.066}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": 0.0107}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": -0.3197}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "ESEAAT", "skill": -0.1101}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": -0.0043}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": -0.1676}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "ESEAAT", "skill": -0.1261}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.1282}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "ETSEIB", "skill": -0.001}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.1055}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "ETSEIB", "skill": 0.0896}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "ETSEIB", "skill": 0.0788}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.1621}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.0523}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.2302}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.181}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": -0.037}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.2115}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.176}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.0613}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.1968}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.1824}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2033}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2034}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.1646}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.359}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.1707}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.1812}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.2374}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.1999}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1719}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.3518}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1933}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2058}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.2085}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1482}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1335}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1983}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1639}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.0733}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2395}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.164}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1326}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.2217}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1522}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1902}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.2285}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.138}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2258}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2183}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1421}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1431}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.2012}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2888}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.2754}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1035}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1449}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1317}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2157}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.3232}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1138}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2312}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.2306}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1391}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2056}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.2322}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0176}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.187}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.7696}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1126}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1834}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.7967}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0079}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.2175}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.3642}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0767}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.27}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": -0.2308}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.027}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Escola Catalunya", "skill": 0.051}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Escola Catalunya", "skill": 0.0845}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.1612}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.0401}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.0914}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.1386}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.0501}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.0751}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.1024}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.0762}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.0862}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.0963}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": -0.3052}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.0339}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.0869}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": -0.1837}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.0295}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.0788}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": -0.0945}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.0395}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.0778}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.2322}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.0053}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Escola Roureda", "skill": -0.0102}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Escola Roureda", "skill": -0.0093}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.0999}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.0848}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.1356}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.0917}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": -0.0669}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.1355}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.0877}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.1019}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.1482}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.0917}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.0222}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.1154}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.0931}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": -0.0146}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.1397}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1169}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1583}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1498}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.301}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.3765}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.1794}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Escola St Julia", "skill": 0.2034}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Escola St Julia", "skill": 0.2058}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.1898}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.0983}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.24}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.1899}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.028}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.2056}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2126}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2823}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2455}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.1668}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.237}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.1581}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.1694}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.2314}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.2033}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.1723}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.3022}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.1955}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "FNB", "skill": -1.3079}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "FNB", "skill": -0.9252}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "FNB", "skill": -1.0512}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "FNB", "skill": -0.7604}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "FNB", "skill": -0.9303}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.9316}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.5431}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.7347}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.9691}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.3406}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.8553}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.918}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.6469}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.4644}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -0.9887}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -3.6364}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -1.0988}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -0.8485}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -4.2696}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -0.7648}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -1.1208}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -4.2521}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -1.0583}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.0296}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.1309}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.1647}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.1731}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.1738}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.221}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2451}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2559}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.1981}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.1313}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.238}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2169}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": -0.0001}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2959}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.2345}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": -0.4056}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Institut Escola Pere Lliscat", "skill": 0.1997}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2452}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": -0.1782}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Institut Escola Pere Lliscat", "skill": 0.2773}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.2086}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": -0.5132}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Institut Escola Pere Lliscat", "skill": 0.199}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.2558}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": -0.108}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.2984}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "Institut Xalest", "skill": 0.2986}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "Institut Xalest", "skill": 0.283}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.226}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.0748}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.209}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.2294}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.1061}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.2275}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.2267}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.0617}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.2189}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.2086}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": -0.0605}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.2046}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.2073}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.0493}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.2035}
+{"exp": "upc_loio", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.2076}
+{"exp": "upc_loio", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": -0.1459}
+{"exp": "upc_loio", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.1926}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.0943}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.0036}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "ETSEIB", "skill": 0.011}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "ETSEIB", "skill": 0.0077}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "ETSEIB", "skill": -0.0034}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.1815}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.273}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "ETSEIB", "skill": 0.249}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.2263}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": -0.0588}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "ETSEIB", "skill": 0.2341}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.2171}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.0888}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "ETSEIB", "skill": 0.2118}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2364}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.3346}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "ETSEIB", "skill": 0.2712}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2342}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2789}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "ETSEIB", "skill": 0.2052}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.2298}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.3071}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "ETSEIB", "skill": 0.2113}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1468}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.3548}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1823}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2007}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.2259}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.0981}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1742}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1385}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1248}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.106}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2387}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1309}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1119}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.2211}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1213}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1547}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Joan Montllor", "skill": 0.1558}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.1091}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2029}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Joan Montllor", "skill": 0.2026}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.0839}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1531}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Joan Montllor", "skill": 0.1265}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1845}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.7001}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0436}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0088}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0168}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1374}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.5012}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0541}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.14}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.4282}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0217}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1023}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.5624}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.0791}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1245}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.9633}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.1481}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.0913}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.5749}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.3613}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": 0.1525}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.7379}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Bressol Vapor Buxeda Nou", "skill": -0.259}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.177}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": -0.4468}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Escola Catalunya", "skill": 0.1959}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Escola Catalunya", "skill": 0.1594}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Escola Catalunya", "skill": 0.16}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.0696}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.0258}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Catalunya", "skill": 0.1069}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.0686}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": -0.0229}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Catalunya", "skill": 0.1169}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.0192}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.0044}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Catalunya", "skill": 0.0826}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.0457}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": -0.1142}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Catalunya", "skill": 0.094}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.0503}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": -0.1043}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Catalunya", "skill": 0.0949}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.011}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": -0.218}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Catalunya", "skill": 0.0837}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": 0.1325}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": -0.0097}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Escola Roureda", "skill": 0.2678}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Escola Roureda", "skill": 0.2965}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Escola Roureda", "skill": 0.2926}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.2006}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.2714}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Escola Roureda", "skill": 0.282}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.1891}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.1591}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Escola Roureda", "skill": 0.3125}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.1755}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.201}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Escola Roureda", "skill": 0.2926}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.1495}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.0586}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola Roureda", "skill": 0.2417}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.1761}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.1917}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola Roureda", "skill": 0.2654}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.212}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.1918}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola Roureda", "skill": 0.2792}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.1603}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.2289}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Escola St Julia", "skill": 0.2006}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Escola St Julia", "skill": 0.2046}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Escola St Julia", "skill": 0.2125}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.1114}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.1509}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Escola St Julia", "skill": 0.2049}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.0965}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.0932}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Escola St Julia", "skill": 0.1109}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.1221}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.2062}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Escola St Julia", "skill": 0.1709}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.0899}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.0843}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Escola St Julia", "skill": 0.0633}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.0873}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.0492}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Escola St Julia", "skill": 0.0477}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.0985}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.1439}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Escola St Julia", "skill": 0.0637}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "FNB", "skill": -2.7887}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "FNB", "skill": -3.7324}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "FNB", "skill": -3.7891}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "FNB", "skill": -2.0168}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "FNB", "skill": -1.7137}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "FNB", "skill": -2.2725}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "FNB", "skill": -0.5864}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "FNB", "skill": -1.7926}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "FNB", "skill": -2.435}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "FNB", "skill": -0.1927}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "FNB", "skill": -1.0019}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "FNB", "skill": -2.3251}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "FNB", "skill": -1.8927}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "FNB", "skill": -0.9412}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -2.5538}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -49.548}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "FNB", "skill": -4.3937}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -2.1012}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -17.5554}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "FNB", "skill": -2.9974}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -2.9537}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -21.7238}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "FNB", "skill": -4.2312}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.1688}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": -0.099}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "Institut Xalest", "skill": 0.2319}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "Institut Xalest", "skill": 0.1896}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "Institut Xalest", "skill": 0.1768}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.1627}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.0795}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "Institut Xalest", "skill": 0.1689}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.1618}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.0696}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "Institut Xalest", "skill": 0.1517}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.1645}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": -0.0724}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "Institut Xalest", "skill": 0.1394}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.1618}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": -0.3092}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "Institut Xalest", "skill": 0.1235}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.1562}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": -0.0479}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "Institut Xalest", "skill": 0.1564}
+{"exp": "upc_loio", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.1481}
+{"exp": "upc_loio", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": -0.2333}
+{"exp": "upc_loio", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "Institut Xalest", "skill": 0.1066}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0189}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0309}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0304}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_A", "skill": 0.0418}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_A", "skill": 0.0302}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0191}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0093}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0151}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0192}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0084}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0181}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0192}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0069}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0141}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.0193}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0087}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0188}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0193}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": -0.0092}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0142}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0194}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": -0.0033}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": -0.0268}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0207}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.021}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0475}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_B", "skill": 0.0595}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_B", "skill": 0.0402}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0208}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0029}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0127}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0209}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0025}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0087}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0209}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0029}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0074}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0211}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0196}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0027}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.021}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": -0.0073}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.0145}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.021}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.011}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.0297}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_C", "skill": -0.0023}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_C", "skill": -0.0065}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_C", "skill": -0.0222}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_C", "skill": 0.0037}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_C", "skill": -0.001}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_C", "skill": -0.0024}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_C", "skill": -0.002}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_C", "skill": -0.0121}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_C", "skill": -0.0026}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_C", "skill": -0.0002}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_C", "skill": -0.0037}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_C", "skill": -0.0025}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_C", "skill": -0.0001}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_C", "skill": -0.0039}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": -0.003}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": -0.0349}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": -0.0907}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": -0.0031}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": -0.0278}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": -0.0805}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": -0.003}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": -0.0364}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": -0.0692}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0229}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0796}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0537}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_D", "skill": 0.0652}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_D", "skill": 0.0522}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0226}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0085}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0247}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0227}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0087}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0218}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0227}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0072}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0214}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": 0.0231}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0138}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0375}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": 0.0234}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": 0.0093}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0006}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": 0.0231}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0514}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0155}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_E", "skill": -0.0065}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0063}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0018}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_E", "skill": 0.0045}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_E", "skill": 0.009}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_E", "skill": -0.0066}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_E", "skill": -0.0037}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_E", "skill": -0.0049}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_E", "skill": -0.0066}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_E", "skill": -0.0054}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_E", "skill": -0.0098}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_E", "skill": -0.0066}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_E", "skill": -0.0041}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_E", "skill": -0.0066}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0071}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0337}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0494}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0073}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0208}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0367}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0071}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0351}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0653}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0101}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0388}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0462}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 1, "held": "AAL_F", "skill": 0.052}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "real", "seed": 2, "held": "AAL_F", "skill": 0.0537}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.01}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.002}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0065}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.01}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_F", "skill": -0.0011}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0045}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.01}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_F", "skill": -0.0011}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0065}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0099}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": -0.0223}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0079}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0098}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": -0.0079}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0143}
+{"exp": "aal_looo", "h": 1, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.0099}
+{"exp": "aal_looo", "h": 1, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.0144}
+{"exp": "aal_looo", "h": 1, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.0043}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0213}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0536}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0497}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_A", "skill": 0.0449}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_A", "skill": 0.0436}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0215}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0128}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0175}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0216}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0148}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0164}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0216}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.011}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0218}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.0217}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0311}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0458}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0217}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": -0.0089}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": -0.0072}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0217}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0029}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": -0.0078}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0186}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0281}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0354}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_B", "skill": 0.0375}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_B", "skill": 0.0298}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.019}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0113}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0093}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.019}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0092}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0123}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.019}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0065}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0138}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0191}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0328}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0453}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.019}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": -0.019}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": -0.0461}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.0191}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.0225}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.0525}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0103}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0201}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_C", "skill": -0.0107}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_C", "skill": 0.0254}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_C", "skill": 0.019}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0099}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0098}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0109}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0099}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0119}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0087}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0099}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0106}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0105}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0097}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": -0.0245}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": -0.0498}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0097}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": -0.0151}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": -0.0829}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.0098}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": -0.0167}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": -0.047}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0169}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0565}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0443}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_D", "skill": 0.0548}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_D", "skill": 0.039}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0165}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0111}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.018}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0165}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0118}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0151}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0166}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0091}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0148}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": 0.0166}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0236}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0419}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": 0.0169}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0079}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0506}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": 0.0166}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0343}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0278}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0085}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0255}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0225}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_E", "skill": 0.0143}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_E", "skill": 0.021}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0086}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0094}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0083}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0086}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0096}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0065}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0085}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0077}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.007}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0085}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0288}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0503}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0083}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0154}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0385}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0086}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0217}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0374}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0129}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0481}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.039}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 1, "held": "AAL_F", "skill": 0.0433}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "real", "seed": 2, "held": "AAL_F", "skill": 0.0419}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0127}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0105}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0111}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0127}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0092}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0079}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0127}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0054}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0116}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0126}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": -0.0242}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": -0.0298}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0126}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": -0.0111}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": -0.0147}
+{"exp": "aal_looo", "h": 3, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.0125}
+{"exp": "aal_looo", "h": 3, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.0255}
+{"exp": "aal_looo", "h": 3, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.037}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0323}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0665}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0663}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_A", "skill": 0.0545}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_A", "skill": 0.0578}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0322}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0242}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0317}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0324}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0239}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0265}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0323}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0232}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0275}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.0324}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0121}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": -0.0615}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0325}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0097}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": -0.0096}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0325}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0142}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": -0.0209}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0271}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0476}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0453}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_B", "skill": 0.0446}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_B", "skill": 0.0387}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0274}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0202}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0275}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0275}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0177}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0227}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0276}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0163}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.024}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0277}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0153}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": -0.0511}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.0275}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": -0.0112}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": -0.0125}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.0276}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.0146}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": -0.035}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0284}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0301}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0262}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_C", "skill": 0.0346}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_C", "skill": 0.0078}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.028}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0276}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0273}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.028}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0257}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0294}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0279}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0266}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0211}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0277}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0102}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0004}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0279}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0168}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0098}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.028}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.0159}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.001}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.016}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0404}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0315}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_D", "skill": 0.0335}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_D", "skill": 0.0437}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0158}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0141}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0211}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0157}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0167}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0173}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.016}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0093}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0149}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": 0.0159}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0548}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.056}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": 0.0159}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0366}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0271}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": 0.0155}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0717}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0249}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0252}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0444}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0236}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_E", "skill": 0.0369}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_E", "skill": 0.037}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0252}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0204}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0222}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0253}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0228}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0228}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0252}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0256}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0241}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0252}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0021}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": -0.0184}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0251}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0065}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": -0.0046}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0254}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0057}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": -0.0076}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0244}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0572}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0511}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 1, "held": "AAL_F", "skill": 0.0494}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "real", "seed": 2, "held": "AAL_F", "skill": 0.0515}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0242}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0234}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0247}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0242}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0194}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0215}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0241}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0191}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0216}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0241}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": -0.0025}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": -0.0063}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0241}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0046}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": -0.0058}
+{"exp": "aal_looo", "h": 6, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.024}
+{"exp": "aal_looo", "h": 6, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.0045}
+{"exp": "aal_looo", "h": 6, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": -0.0191}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0603}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.0946}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_A", "skill": 0.1026}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_A", "skill": 0.099}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_A", "skill": 0.0918}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.06}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.0449}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_A", "skill": 0.052}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0602}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0494}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_A", "skill": 0.0484}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0601}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0482}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_A", "skill": 0.0497}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.06}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.0403}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_A", "skill": 0.0106}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0603}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0433}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_A", "skill": 0.0031}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0603}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.0452}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_A", "skill": 0.015}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0501}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.07}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_B", "skill": 0.0704}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_B", "skill": 0.07}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_B", "skill": 0.061}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0504}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0399}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_B", "skill": 0.0452}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0505}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0394}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_B", "skill": 0.0445}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0505}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0335}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_B", "skill": 0.0414}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0505}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0079}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_B", "skill": 0.0036}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.0504}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.0108}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_B", "skill": 0.0004}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.0505}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.0179}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_B", "skill": 0.0039}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0572}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0425}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_C", "skill": 0.0389}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_C", "skill": 0.0345}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_C", "skill": 0.0377}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0568}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.0523}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_C", "skill": 0.052}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0568}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0586}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_C", "skill": 0.0573}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0567}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0552}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_C", "skill": 0.0536}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0566}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0544}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_C", "skill": 0.0495}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0568}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0541}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_C", "skill": 0.0568}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.0569}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.058}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_C", "skill": 0.0427}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0274}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0441}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_D", "skill": 0.0333}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_D", "skill": 0.0074}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_D", "skill": 0.0422}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0273}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0295}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_D", "skill": 0.0351}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0273}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0263}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_D", "skill": 0.0225}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0276}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0237}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_D", "skill": 0.0273}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": 0.0275}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0387}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_D", "skill": -0.0525}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": 0.0273}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0285}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_D", "skill": -0.0365}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": 0.0268}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0177}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_D", "skill": -0.0453}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0515}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0593}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_E", "skill": 0.0597}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_E", "skill": 0.0613}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_E", "skill": 0.0625}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0516}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.042}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_E", "skill": 0.0471}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0516}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.0493}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_E", "skill": 0.049}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0516}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0459}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_E", "skill": 0.0481}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0516}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0316}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_E", "skill": 0.0233}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0516}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0354}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_E", "skill": 0.0231}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0518}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0373}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_E", "skill": 0.0296}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0481}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.068}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 0, "held": "AAL_F", "skill": 0.0735}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 1, "held": "AAL_F", "skill": 0.0634}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "real", "seed": 2, "held": "AAL_F", "skill": 0.0706}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0479}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0437}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 0, "held": "AAL_F", "skill": 0.0439}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0479}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0396}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 1, "held": "AAL_F", "skill": 0.0461}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0479}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.036}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "phase", "seed": 2, "held": "AAL_F", "skill": 0.0433}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0478}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0243}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 0, "held": "AAL_F", "skill": 0.0068}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0478}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0323}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 1, "held": "AAL_F", "skill": 0.0224}
+{"exp": "aal_looo", "h": 12, "model": "ridge", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.0477}
+{"exp": "aal_looo", "h": 12, "model": "hgb", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.0241}
+{"exp": "aal_looo", "h": 12, "model": "gru", "world": "iaaft", "seed": 2, "held": "AAL_F", "skill": 0.0206}
+ALL DONE

@@ -1,0 +1,73 @@
+rep 0 done
+rep 1 done
+rep 2 done
+rep 3 done
+rep 4 done
+rep 5 done
+rep 6 done
+rep 7 done
+                                              c_a      k   lam0  tau_hat
+noise tau_min est                                                       
+0.0   0.0     E1 diff+OLS                   0.941  0.934  0.302      NaN
+              E2 integrated                 0.973  0.971  0.299      NaN
+              E3 exact one-step             1.000  1.000  0.300      NaN
+              E4 output error               1.000  1.000  0.300      NaN
+              E5 output error + sensor lag  1.038  1.044  0.293    0.026
+      5.0     E1 diff+OLS                   0.575  0.527  0.295      NaN
+              E2 integrated                 0.641  0.597  0.310      NaN
+              E3 exact one-step             0.604  0.560  0.295      NaN
+              E4 output error               0.793  0.767  0.315      NaN
+              E5 output error + sensor lag  1.000  1.000  0.301    4.997
+10.0  0.0     E1 diff+OLS                   0.923  0.915  0.306      NaN
+              E2 integrated                 0.973  0.973  0.297      NaN
+              E3 exact one-step             1.376  1.426  0.286      NaN
+              E4 output error               1.000  1.000  0.299      NaN
+              E5 output error + sensor lag  1.038  1.046  0.291    0.008
+      5.0     E1 diff+OLS                   0.574  0.524  0.299      NaN
+              E2 integrated                 0.651  0.608  0.311      NaN
+              E3 exact one-step             0.863  0.866  0.285      NaN
+              E4 output error               0.793  0.766  0.315      NaN
+              E5 output error + sensor lag  1.002  1.002  0.300    5.040
+training_data_1.csv p02 done
+training_data_2.csv p02 done
+training_data_2.csv supply done
+ventilation_test.csv p02 done
+ventilation_test.csv supply done
+ALL p02 done
+ALL supply done
+                file baseline     n  segments                          est   c_a     k  lam0  removal_ratio  tau_min  implied_airflow_ratio
+ training_data_1.csv      p02  8444        51                  E1 diff+OLS 0.768 0.557 0.079          0.579      NaN                  0.754
+ training_data_1.csv      p02  8444        51                E2 integrated 0.885 0.650 0.117          0.683      NaN                  0.771
+ training_data_1.csv      p02  8444        51            E3 exact one-step 0.816 0.596 0.111          0.627      NaN                  0.768
+ training_data_1.csv      p02  8444        51              E4 output error 0.953 0.752 0.071          0.772      NaN                  0.810
+ training_data_1.csv      p02  8444        51 E5 output error + sensor lag 1.012 0.795 0.110          0.826    0.741                  0.816
+ training_data_2.csv      p02  4089        13                  E1 diff+OLS 0.717 0.358 0.352          0.474      NaN                  0.661
+ training_data_2.csv      p02  4089        13                E2 integrated 0.875 0.444 0.466          0.597      NaN                  0.682
+ training_data_2.csv      p02  4089        13            E3 exact one-step 0.778 0.395 0.401          0.527      NaN                  0.677
+ training_data_2.csv      p02  4089        13              E4 output error 1.024 0.542 0.610          0.742      NaN                  0.725
+ training_data_2.csv      p02  4089        13 E5 output error + sensor lag 1.127 0.599 0.698          0.827    1.652                  0.734
+ training_data_2.csv   supply  4089        13                  E1 diff+OLS 0.701 0.476 0.052          0.492      NaN                  0.702
+ training_data_2.csv   supply  4089        13                E2 integrated 0.840 0.531 0.231          0.607      NaN                  0.722
+ training_data_2.csv   supply  4089        13            E3 exact one-step 0.768 0.521 0.100          0.553      NaN                  0.721
+ training_data_2.csv   supply  4089        13              E4 output error 0.949 0.580 0.403          0.712      NaN                  0.750
+ training_data_2.csv   supply  4089        13 E5 output error + sensor lag 0.986 0.601 0.434          0.743    0.007                  0.754
+ventilation_test.csv      p02  1430         3                  E1 diff+OLS 0.960 0.698 0.255          0.832      NaN                  0.867
+ventilation_test.csv      p02  1430         3                E2 integrated 1.128 0.829 0.304          0.989      NaN                  0.877
+ventilation_test.csv      p02  1430         3            E3 exact one-step 1.032 0.756 0.285          0.905      NaN                  0.877
+ventilation_test.csv      p02  1430         3              E4 output error 1.287 0.976 0.304          1.136      NaN                  0.883
+ventilation_test.csv      p02  1430         3 E5 output error + sensor lag 1.337 1.030 0.279          1.177    0.016                  0.881
+ventilation_test.csv   supply  1430         3                  E1 diff+OLS 0.919 0.727 0.122          0.791      NaN                  0.861
+ventilation_test.csv   supply  1430         3                E2 integrated 1.073 0.852 0.163          0.938      NaN                  0.874
+ventilation_test.csv   supply  1430         3            E3 exact one-step 0.990 0.788 0.143          0.864      NaN                  0.873
+ventilation_test.csv   supply  1430         3              E4 output error 1.219 1.004 0.129          1.072      NaN                  0.880
+ventilation_test.csv   supply  1430         3 E5 output error + sensor lag 1.265 1.056 0.102          1.110    0.002                  0.878
+                 ALL      p02 13963        67                  E1 diff+OLS 0.745 0.441 0.312          0.536      NaN                  0.719
+                 ALL      p02 13963        67                E2 integrated 0.870 0.532 0.360          0.641      NaN                  0.737
+                 ALL      p02 13963        67            E3 exact one-step 0.798 0.480 0.345          0.586      NaN                  0.734
+                 ALL      p02 13963        67              E4 output error 1.005 0.703 0.283          0.789      NaN                  0.785
+                 ALL      p02 13963        67 E5 output error + sensor lag 1.078 0.757 0.320          0.854    1.151                  0.793
+                 ALL   supply  5519        16                  E1 diff+OLS 0.729 0.497 0.135          0.546      NaN                  0.749
+                 ALL   supply  5519        16                E2 integrated 0.860 0.561 0.278          0.662      NaN                  0.770
+                 ALL   supply  5519        16            E3 exact one-step 0.796 0.545 0.177          0.610      NaN                  0.766
+                 ALL   supply  5519        16              E4 output error 1.015 0.678 0.380          0.816      NaN                  0.804
+                 ALL   supply  5519        16 E5 output error + sensor lag 1.049 0.704 0.393          0.847    0.005                  0.808

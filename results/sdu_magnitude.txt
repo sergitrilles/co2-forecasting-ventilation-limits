@@ -1,0 +1,20 @@
+ tag  room    n  days  occ_mean  occ_max  excess_p90     a  a_lo  a_hi  V_true    V_hat  ratio  ratio_lo  ratio_hi  g_implied_mLs   lam0  lamD  lamD_lo  lamD_hi  lamD_noN  lam0_noN  diff_lo  diff_hi
+main     1 5808    44    17.342     80.0     336.004 2.443 1.879 3.060  461.48 6688.248 14.493    11.568    18.845          0.313 -0.397 0.928    0.699    1.169     0.867    -0.635   -0.147    0.028
+main     2 5808    44     8.069     62.0     243.840 3.402 1.748 5.025  418.75 4802.142 11.468     7.765    22.321          0.396 -0.165 1.082    0.445    1.773     0.981    -0.349   -0.250    0.014
+main     3 5808    44     7.821     76.0     254.080 4.650 2.912 6.458  418.75 3513.301  8.390     6.042    13.399          0.541 -0.393 1.327    0.998    1.701     1.057    -0.542   -0.417   -0.112
+
+         tag  room     a  ratio  g_implied_mLs  lamD  lamD_noN
+      Ce=p05     1 2.405 14.720          0.308 0.956     0.901
+      Ce=p05     2 3.386 11.524          0.394 1.093     0.994
+      Ce=p05     3 4.601  8.480          0.535 1.348     1.076
+deriv+-10min     1 2.059 17.193          0.264 0.554     0.504
+deriv+-10min     2 3.270 11.932          0.380 1.012     0.923
+deriv+-10min     3 4.551  8.573          0.529 1.285     1.026
+  1-min data     1 2.409 14.695          0.309 1.042     0.981
+  1-min data     2 3.477 11.223          0.404 1.103     0.993
+  1-min data     3 4.481  8.707          0.521 1.337     1.074
+
+Z1 magnitude recovered (ratio in [0.7,1.43]): 0/3; outside: 3/3 -> NOT RECOVERED
+   implied emission per person (mL/s, plausible 3.6-5.6): [0.31, 0.4, 0.54]
+Z2 lamD>0 with N: 3/3 (interval above 0: 3/3)
+Z3 lamD(noN) < lamD(N): 3/3 (difference interval below 0: 1/3)

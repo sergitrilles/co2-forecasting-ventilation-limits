@@ -1,0 +1,72 @@
+h 1 test windows 7089 segments 49
+{"h": 1, "world": "real", "model": "ridge", "seed": 0, "skill": 0.1729}
+C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] El sistema no puede encontrar el archivo especificado
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 501, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 969, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1438, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+{"h": 1, "world": "real", "model": "hgb", "seed": 0, "skill": 0.2186}
+{"h": 1, "world": "real", "model": "gru", "seed": 0, "skill": 0.2149}
+{"h": 1, "world": "real", "model": "gru", "seed": 1, "skill": 0.2288}
+{"h": 1, "world": "real", "model": "gru", "seed": 2, "skill": 0.2098}
+{"h": 1, "world": "phase", "model": "ridge", "seed": 0, "skill": 0.1943}
+{"h": 1, "world": "phase", "model": "hgb", "seed": 0, "skill": 0.1075}
+{"h": 1, "world": "phase", "model": "gru", "seed": 0, "skill": 0.1783}
+{"h": 1, "world": "phase", "model": "ridge", "seed": 1, "skill": 0.193}
+{"h": 1, "world": "phase", "model": "hgb", "seed": 1, "skill": 0.1345}
+{"h": 1, "world": "phase", "model": "gru", "seed": 1, "skill": 0.191}
+{"h": 1, "world": "phase", "model": "ridge", "seed": 2, "skill": 0.1997}
+{"h": 1, "world": "phase", "model": "hgb", "seed": 2, "skill": 0.1469}
+{"h": 1, "world": "phase", "model": "gru", "seed": 2, "skill": 0.198}
+h 3 test windows 6602 segments 45
+{"h": 3, "world": "real", "model": "ridge", "seed": 0, "skill": 0.1238}
+{"h": 3, "world": "real", "model": "hgb", "seed": 0, "skill": 0.1546}
+{"h": 3, "world": "real", "model": "gru", "seed": 0, "skill": 0.1213}
+{"h": 3, "world": "real", "model": "gru", "seed": 1, "skill": 0.1217}
+{"h": 3, "world": "real", "model": "gru", "seed": 2, "skill": 0.1248}
+{"h": 3, "world": "phase", "model": "ridge", "seed": 0, "skill": 0.1412}
+{"h": 3, "world": "phase", "model": "hgb", "seed": 0, "skill": 0.0769}
+{"h": 3, "world": "phase", "model": "gru", "seed": 0, "skill": 0.1128}
+{"h": 3, "world": "phase", "model": "ridge", "seed": 1, "skill": 0.1432}
+{"h": 3, "world": "phase", "model": "hgb", "seed": 1, "skill": 0.0882}
+{"h": 3, "world": "phase", "model": "gru", "seed": 1, "skill": 0.1145}
+{"h": 3, "world": "phase", "model": "ridge", "seed": 2, "skill": 0.1418}
+{"h": 3, "world": "phase", "model": "hgb", "seed": 2, "skill": 0.1003}
+{"h": 3, "world": "phase", "model": "gru", "seed": 2, "skill": 0.0924}
+h 6 test windows 5927 segments 39
+{"h": 6, "world": "real", "model": "ridge", "seed": 0, "skill": 0.1023}
+{"h": 6, "world": "real", "model": "hgb", "seed": 0, "skill": 0.0611}
+{"h": 6, "world": "real", "model": "gru", "seed": 0, "skill": 0.0986}
+{"h": 6, "world": "real", "model": "gru", "seed": 1, "skill": 0.0886}
+{"h": 6, "world": "real", "model": "gru", "seed": 2, "skill": 0.1089}
+{"h": 6, "world": "phase", "model": "ridge", "seed": 0, "skill": 0.1136}
+{"h": 6, "world": "phase", "model": "hgb", "seed": 0, "skill": 0.045}
+{"h": 6, "world": "phase", "model": "gru", "seed": 0, "skill": 0.0529}
+{"h": 6, "world": "phase", "model": "ridge", "seed": 1, "skill": 0.1195}
+{"h": 6, "world": "phase", "model": "hgb", "seed": 1, "skill": 0.0197}
+{"h": 6, "world": "phase", "model": "gru", "seed": 1, "skill": 0.0542}
+{"h": 6, "world": "phase", "model": "ridge", "seed": 2, "skill": 0.1139}
+{"h": 6, "world": "phase", "model": "hgb", "seed": 2, "skill": 0.036}
+{"h": 6, "world": "phase", "model": "gru", "seed": 2, "skill": 0.0601}
+h 12 test windows 4797 segments 28
+{"h": 12, "world": "real", "model": "ridge", "seed": 0, "skill": 0.1949}
+{"h": 12, "world": "real", "model": "hgb", "seed": 0, "skill": 0.1293}
+{"h": 12, "world": "real", "model": "gru", "seed": 0, "skill": 0.2107}
+{"h": 12, "world": "real", "model": "gru", "seed": 1, "skill": 0.2349}
+{"h": 12, "world": "real", "model": "gru", "seed": 2, "skill": 0.2156}
+{"h": 12, "world": "phase", "model": "ridge", "seed": 0, "skill": 0.1946}
+{"h": 12, "world": "phase", "model": "hgb", "seed": 0, "skill": 0.0594}
+{"h": 12, "world": "phase", "model": "gru", "seed": 0, "skill": 0.1209}
+{"h": 12, "world": "phase", "model": "ridge", "seed": 1, "skill": 0.1989}
+{"h": 12, "world": "phase", "model": "hgb", "seed": 1, "skill": 0.0297}
+{"h": 12, "world": "phase", "model": "gru", "seed": 1, "skill": 0.1158}
+{"h": 12, "world": "phase", "model": "ridge", "seed": 2, "skill": 0.1924}
+{"h": 12, "world": "phase", "model": "hgb", "seed": 2, "skill": 0.0502}
+{"h": 12, "world": "phase", "model": "gru", "seed": 2, "skill": 0.1436}

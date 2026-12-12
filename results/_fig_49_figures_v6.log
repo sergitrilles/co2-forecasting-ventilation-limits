@@ -1,0 +1,26 @@
+trace segment 2024-09-25 08:27:00 572 N levels [0. 1. 2.]
+model school  minutes world   diff     lo     hi
+  gru     VA       15 phase  0.030  0.002  0.071
+  gru     VA       15 iaaft  0.018  0.001  0.039
+  gru     VA       60 phase  0.055  0.024  0.079
+  gru     VA       60 iaaft -0.024 -0.035 -0.012
+  gru     VF       15 phase -0.001 -0.047  0.044
+  gru     VF       15 iaaft -0.000 -0.034  0.030
+  gru     VF       60 phase -0.012 -0.078  0.051
+  gru     VF       60 iaaft -0.024 -0.088  0.029
+  hgb     VA       15 phase  0.025 -0.021  0.072
+  hgb     VA       15 iaaft -0.011 -0.059  0.036
+  hgb     VA       60 phase  0.086  0.043  0.125
+  hgb     VA       60 iaaft  0.008 -0.028  0.054
+  hgb     VF       15 phase -0.128 -0.223 -0.049
+  hgb     VF       15 iaaft -0.101 -0.205 -0.020
+  hgb     VF       60 phase -0.240 -0.456 -0.110
+  hgb     VF       60 iaaft -0.189 -0.398 -0.054
+ridge     VA       15 phase -0.017 -0.025 -0.008
+ridge     VA       15 iaaft -0.011 -0.022  0.000
+ridge     VA       60 phase  0.001 -0.007  0.014
+ridge     VA       60 iaaft  0.005 -0.015  0.024
+ridge     VF       15 phase  0.003 -0.007  0.016
+ridge     VF       15 iaaft  0.005 -0.017  0.026
+ridge     VF       60 phase  0.022  0.009  0.049
+ridge     VF       60 iaaft  0.030 -0.014  0.069

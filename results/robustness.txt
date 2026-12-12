@@ -1,0 +1,90 @@
+[WinError 2] El sistema no puede encontrar el archivo especificado
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 501, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 969, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1438, in _execute_child
+A. ridge skill by gap handling
+ h                       5      15     30     60     120
+test world                                             
+VA   phase_filled     0.048  0.099  0.169  0.259  0.346
+     phase_reimposed  0.052  0.102  0.171  0.263  0.347
+     real_dropped     0.028  0.085  0.163  0.261  0.350
+     real_filled      0.049  0.099  0.168  0.258  0.346
+VF   phase_filled     0.028  0.045  0.072  0.172  0.281
+     phase_reimposed  0.019  0.024  0.042  0.148  0.249
+     real_dropped     0.006  0.025  0.065  0.172  0.278
+     real_filled      0.028  0.044  0.072  0.172  0.281
+world
+phase_filled       25096.0
+phase_reimposed    11904.0
+real_dropped       11904.0
+real_filled        25096.0
+B. flagged room-days
+  room  days_flagged  days    ref
+VA_01             1    24 422.50
+VA_02             3    24 437.00
+VA_03             1    24 423.25
+VA_04             1    23 425.50
+VA_05             1    22 423.00
+VA_06             0    24 441.50
+VF_01             4    25 419.00
+VF_02             5    25 447.00
+VF_03             0    25 419.25
+VF_04             3    28 448.00
+VF_05             2    25 436.00
+VF_06             7    28 434.00 
+ total 28 of 297
+                  data  h test model   real  phase   diff  n_test
+              all data 15   VA ridge  0.085  0.104 -0.018    9395
+              all data 15   VA   hgb  0.080  0.055  0.024    9395
+              all data 15   VF ridge  0.025  0.027 -0.002    8990
+              all data 15   VF   hgb -0.131  0.006 -0.137    8990
+              all data 60   VA ridge  0.261  0.266 -0.004    9345
+              all data 60   VA   hgb  0.260  0.182  0.079    9345
+              all data 60   VF ridge  0.172  0.161  0.011    8889
+              all data 60   VF   hgb -0.125  0.152 -0.277    8889
+anomalous days removed 15   VA ridge  0.110  0.112 -0.002    9162
+anomalous days removed 15   VA   hgb  0.101  0.066  0.035    9162
+anomalous days removed 15   VF ridge  0.023  0.029 -0.007    8286
+anomalous days removed 15   VF   hgb -0.292  0.001 -0.293    8286
+anomalous days removed 60   VA ridge  0.275  0.267  0.009    9112
+anomalous days removed 60   VA   hgb  0.253  0.171  0.082    9112
+anomalous days removed 60   VF ridge  0.161  0.159  0.003    8181
+anomalous days removed 60   VF   hgb -0.214  0.136 -0.350    8181
+C1. real - phase, main study, intervals by room-day vs by school-date
+ model test  h   diff  roomday_lo  roomday_hi  n_roomdays  date_lo  date_hi  n_dates
+ridge   VA 15 -0.017      -0.024      -0.008          52   -0.021   -0.008       11
+ridge   VA 30 -0.006      -0.010      -0.002          52   -0.009   -0.003       11
+ridge   VA 60  0.001      -0.001       0.004          52   -0.003    0.004       11
+ridge   VF 15  0.003      -0.005       0.014          66   -0.006    0.020       12
+ridge   VF 30  0.024       0.015       0.040          66    0.014    0.051       12
+ridge   VF 60  0.022       0.010       0.043          66    0.007    0.077       12
+  hgb   VA 15  0.025      -0.019       0.067          52    0.010    0.050       11
+  hgb   VA 30  0.073       0.041       0.099          52    0.037    0.112       11
+  hgb   VA 60  0.086       0.058       0.113          52    0.046    0.115       11
+  hgb   VF 15 -0.128      -0.226      -0.060          66   -0.216   -0.071       12
+  hgb   VF 30 -0.238      -0.449      -0.106          66   -0.405   -0.126       12
+  hgb   VF 60 -0.240      -0.435      -0.123          66   -0.404   -0.122       12
+  gru   VA 15  0.030       0.007       0.055          52    0.004    0.059       11
+  gru   VA 30  0.052       0.022       0.089          52    0.017    0.092       11
+  gru   VA 60  0.055       0.037       0.073          52    0.034    0.072       11
+  gru   VF 15 -0.001      -0.030       0.020          66   -0.040    0.019       12
+  gru   VF 30 -0.109      -0.184      -0.058          66   -0.183   -0.058       12
+  gru   VF 60 -0.012      -0.069       0.032          66   -0.069    0.057       12
+C2. real - phase, external, intervals by session vs by site, and without ETSEIB
+ model  h   diff  session_lo  session_hi  site_lo  site_hi  n_sites  diff_noETSEIB  noE_lo  noE_hi
+ridge  5 -0.023      -0.026      -0.017   -0.027   -0.016       13         -0.024  -0.027  -0.013
+ridge 15 -0.018      -0.024      -0.009   -0.026   -0.009       11         -0.022  -0.027  -0.014
+ridge 30 -0.013      -0.018      -0.004   -0.021   -0.003       10         -0.017  -0.024  -0.012
+ridge 60 -0.000      -0.007       0.002   -0.011    0.003       10          0.001  -0.010   0.004
+  hgb  5  0.089       0.028       0.129    0.023    0.125       13          0.095  -0.000   0.133
+  hgb 15  0.066       0.029       0.087    0.025    0.084       11          0.057  -0.002   0.073
+  hgb 30  0.028      -0.031       0.077   -0.054    0.091       10          0.005  -0.098   0.048
+  hgb 60  0.083       0.001       0.137   -0.012    0.161       10          0.061  -0.056   0.102
+  gru  5  0.029       0.003       0.047   -0.030    0.050       13          0.015  -0.043   0.038
+  gru 15  0.016      -0.035       0.083   -0.064    0.093       11         -0.019  -0.075   0.051
+  gru 30  0.043      -0.018       0.132   -0.064    0.155       10          0.002  -0.131   0.080
+  gru 60  0.094       0.014       0.145   -0.013    0.168       10          0.069  -0.061   0.115

@@ -1,0 +1,5 @@
+          group  k  ratio  dl_lo  dl_hi  hksj_lo  hksj_hi  pi_lo  pi_hi  tau2
+       all nine  9  0.562  0.418  0.755    0.356    0.885  0.222  1.422 0.132
+Aalborg offices  6  0.375  0.268  0.525    0.229    0.615  0.156  0.906 0.071
+      SDU rooms  3  0.890  0.809  0.978    0.725    1.092  0.370  2.137 0.002
+Aalto: mean measured Q/V = 3.272 h-1; k = 0.406; lambda0 = 0.355; fitted total removal = 1.684 h-1 -> ratio to measured 0.515; c_a = 0.717; implied airflow incl. lambda0 relative to measured = 0.718
