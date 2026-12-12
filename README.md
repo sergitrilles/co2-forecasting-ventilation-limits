@@ -1,4 +1,4 @@
-# Limits of CO2-based forecasting and ventilation inference in buildings: evidence from six datasets
+# Limits of CO2-based forecasting and ventilation inference in buildings
 
 Code, analysis plans, result tables, per-sample predictions and figure scripts for the article of the same title by Sergio Trilles, Francisco Ramos and Carlos González (Universitat Jaume I; Universitat Oberta de Catalunya), submitted to *Building and Environment*.
 
