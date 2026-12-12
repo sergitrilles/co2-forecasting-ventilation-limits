@@ -6,7 +6,7 @@ Outputs: manuscript/final/tables/T_forecast_v13.tex, supp_tables/S22.tex, figure
 import pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-plt.rcParams.update({"font.size": 7.5, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False,
+plt.rcParams.update({"font.size": 9, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False,
                      "axes.linewidth": .6, "lines.linewidth": 1.1, "legend.frameon": False, "pdf.fonttype": 42, "savefig.bbox": "tight"})
 OR, GR, PU = "#E69F00", "#7f7f7f", "#CC79A7"
 TD = "../manuscript/final/tables/"; SD = "../manuscript/final/supp_tables/"
@@ -27,8 +27,8 @@ open(TD + "T_forecast_v13.tex", "w", encoding="utf-8").write("\n".join(rows + ol
 open(SD + "S22.tex", "w", encoding="utf-8").write("\n".join(old[:i_ext - 1] + ["\\hline\\end{tabular}"]) + "\n")
 
 fig, axs = plt.subplots(1, 3, figsize=(6.5, 3.2), sharey=False, gridspec_kw=dict(wspace=.42))
-for ax, model, name, L in zip(axs, ["ridge", "hgb", "gru"], ["Linear (ridge)", "Gradient-boosted trees", "GRU network"], "abc"):
-    ax.text(-0.14, 1.04, L, transform=ax.transAxes, fontweight="bold", fontsize=9, va="bottom"); xs = 0
+for ax, model, name, L in zip(axs, ["ridge", "hgb", "gru"], ["Linear (ridge)", "Boosted trees", "GRU network"], "abc"):
+    ax.text(-0.14, 1.04, L, transform=ax.transAxes, fontweight="bold", fontsize=10.8, va="bottom"); xs = 0
     for school in ("VA", "VF"):
         for mi in (15, 60):
             for w, col, dx, mk in [("phase", OR, -.12, "o"), ("iaaft", PU, .12, "s")]:
@@ -37,8 +37,8 @@ for ax, model, name, L in zip(axs, ["ridge", "hgb", "gru"], ["Linear (ridge)", "
                             label=("real minus phase-randomised" if w == "phase" else "real minus IAAFT") if xs == 0 else None)
             xs += 1
     ax.axhspan(-.02, .02, color=GR, alpha=.15, lw=0); ax.axhline(0, color=GR, lw=.5)
-    ax.set_xticks(range(4)); ax.set_xticklabels(["VF→VA\n15 min", "VF→VA\n60 min", "VA→VF\n15 min", "VA→VF\n60 min"], fontsize=6)
-    ax.set_title(name, fontsize=7.5)
-    if model == "ridge": ax.set_ylabel("skill: real minus surrogate training"); ax.legend(fontsize=6.5, loc="lower left", bbox_to_anchor=(0.0, 1.13), ncol=2)
+    ax.set_xticks(range(4)); ax.set_xticklabels(["VF→VA\n15 min", "VF→VA\n60 min", "VA→VF\n15 min", "VA→VF\n60 min"], fontsize=7.2)
+    ax.set_title(name, fontsize=9)
+    if model == "ridge": ax.set_ylabel("skill: real minus surrogate training"); ax.legend(fontsize=7.8, loc="lower left", bbox_to_anchor=(0.0, 1.13), ncol=2)
 fig.savefig("../figures/v13_fig_transfer.pdf"); fig.savefig("../figures/v13_fig_transfer.png", dpi=220)
 print(open(TD + "T_forecast_v13.tex", encoding="utf-8").read()); print(open(SD + "S22.tex", encoding="utf-8").read())

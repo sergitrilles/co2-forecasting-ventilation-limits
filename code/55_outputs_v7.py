@@ -19,11 +19,12 @@ def w(path, rows): open(path, "w", encoding="utf-8").write("\n".join(rows))
 # ------------------------------------------------------------------ simulation tables
 W = pd.read_csv(R + "sim_sweep.csv"); W["omit"] = W.E1_lamD_noN - W.E1_lamD; W["sdr"] = W.sdN / W.sdxD * 100
 PN = {"closed": "Demand control (\\cotwo{} set-point)", "occupancy": "Occupancy schedule", "open_c": "Independent, duty of DCV", "open_o": "Independent, duty of occupancy"}
-rows = ["\\begin{tabular}{lrrrrrlr}\\hline", "Damper policy & Duty & $\\rho$ & $100\\,\\sigma_{N\\perp}/\\sigma_{xD\\perp}$ & $\\hat\\lambda_D$ E1 with $N$ & $\\hat\\lambda_D$ OE with $N$ & Omission difference (E1) & $\\hat\\lambda_D$ E1 without $N$\\\\\\hline"]
+PS = {"closed": "Demand control", "occupancy": "Occupancy schedule", "open_c": "Independent (duty as DCV)", "open_o": "Independent (duty as schedule)"}
+rows = ["\\begin{tabular}{lrrrrrrl}\\hline", " & & & & \\multicolumn{3}{c}{$\\hat\\lambda_D$ (h$^{-1}$)} & \\\\", "Damper policy & Duty & $\\rho$ & $\\sigma$ ratio & E1, with $N$ & OE, with $N$ & E1, no $N$ & Difference (E1)\\\\\\hline"]
 for p in PN:
     d = W[(W.policy == p) & (W.step == 5) & (W.noise == 5.0)]
-    rows.append(f"{PN[p]} & {d.duty.median():.2f} & {d.pcorr.median():.2f} & {d.sdr.median():.1f} & {d.E1_lamD.median():.2f} & {d.OE_lamD.median():.2f} & "
-                f"{f2(d.omit.median())} {ci2(d.omit.quantile(.05), d.omit.quantile(.95))} & {f2(d.E1_lamD_noN.median())}\\\\")
+    rows.append(f"{PS[p]} & {d.duty.median():.2f} & {d.pcorr.median():.2f} & {d.sdr.median():.1f} & {d.E1_lamD.median():.2f} & {d.OE_lamD.median():.2f} & "
+                f"{f2(d.E1_lamD_noN.median())} & {f2(d.omit.median())} {ci2(d.omit.quantile(.05), d.omit.quantile(.95))}\\\\")
     P("sim 5min/5ppm", p, d[["duty", "pcorr", "sdr", "E1_a", "E1_lamD", "OE_a", "OE_lamD", "omit", "E1_lamD_noN"]].median().round(3).to_dict(), "omit q05/q95", round(d.omit.quantile(.05), 2), round(d.omit.quantile(.95), 2))
 rows.append("\\hline\\end{tabular}"); w(T + "T_sim_v7.tex", rows)
 G = W.groupby(["policy", "noise", "step"]).median(numeric_only=True).reset_index()
@@ -126,10 +127,10 @@ for r in Fd.itertuples():
 rows.append("\\hline\\end{tabular}"); w(S + "S19.tex", rows)
 
 # ================================================================== figures
-plt.rcParams.update({"font.size": 7.5, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False,
+plt.rcParams.update({"font.size": 9, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False,
                      "axes.linewidth": .6, "lines.linewidth": 1.1, "legend.frameon": False, "pdf.fonttype": 42, "savefig.bbox": "tight"})
 K, BL, OR, VE, RE, GR, PU = "#000000", "#0072B2", "#E69F00", "#009E73", "#D55E00", "#7f7f7f", "#CC79A7"
-def lab(ax, s, x=-0.14, y=1.04): ax.text(x, y, s, transform=ax.transAxes, fontweight="bold", fontsize=9, va="bottom")
+def lab(ax, s, x=-0.14, y=1.04): ax.text(x, y, s, transform=ax.transAxes, fontweight="bold", fontsize=10.8, va="bottom")
 def save(fig, name): fig.savefig(f"../figures/{name}.pdf"); fig.savefig(f"../figures/{name}.png", dpi=220); plt.close(fig)
 
 Ss = pd.read_csv(R + "estimators_sim.csv")
@@ -140,7 +141,7 @@ for j, (nz, tau, name, col) in enumerate([(0.0, 0.0, "no noise, no lag", K), (10
     m = Ss[(Ss.noise == nz) & (Ss.tau_min == tau)].groupby("est").c_a.median().reindex(ests)
     ax.plot(np.arange(5) + (j - 1) * .18, m.values, "o", ms=4, color=col, label=name)
 ax.axhline(1, color=GR, ls="--", lw=.8); ax.set_xticks(range(5)); ax.set_xticklabels(["E1", "E2", "E3", "E4", "E5"])
-ax.set_ylabel("emission scale $c_a$ (truth 1)"); ax.set_title("Simulation", fontsize=7.5); ax.set_ylim(0.4, 1.5); ax.legend(fontsize=6, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=1)
+ax.set_ylabel("emission scale $c_a$ (truth 1)"); ax.set_title("Simulation", fontsize=9); ax.set_ylim(0.4, 1.5); ax.legend(fontsize=7.2, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=1)
 ax = fig.add_subplot(gs[0, 1]); lab(ax, "b")
 for j, f in enumerate(FN):
     x = XA.loc["file:" + f]
@@ -151,9 +152,9 @@ for i, (e, col) in enumerate([("E1", RE), ("E4", BL), ("E5", VE)]):
     r = Ai.loc[e]; xx = 3 + (i - 1) * .24
     ax.errorbar(xx - .05, r.c_a, yerr=[[r.c_a - r.c_a_lo], [r.c_a_hi - r.c_a]], fmt="o", ms=4, color=col, lw=.8, capsize=1.2, label=f"{e} $c_a$")
     ax.errorbar(xx + .05, r.k, yerr=[[r.k - r.k_lo], [r.k_hi - r.k]], fmt="^", ms=4, mfc="white", color=col, lw=.8, capsize=1.2, label=f"{e} $k$")
-ax.axhline(1, color=GR, ls="--", lw=.8); ax.set_xticks(range(4)); ax.set_xticklabels(["train\n1", "train\n2", "vent.\ntest", "all"], fontsize=6.3)
-ax.set_ylabel("ratio to reference value"); ax.set_ylim(0.3, 1.45); ax.set_title("Aalto, measured airflow", fontsize=7.5)
-ax.legend(fontsize=6, ncol=3, loc="upper center", bbox_to_anchor=(.5, -0.22), handletextpad=.2, columnspacing=.6)
+ax.axhline(1, color=GR, ls="--", lw=.8); ax.set_xticks(range(4)); ax.set_xticklabels(["train\n1", "train\n2", "vent.\ntest", "all"], fontsize=7.6)
+ax.set_ylabel("ratio to reference value"); ax.set_ylim(0.3, 1.45); ax.set_title("Measured airflow", fontsize=9)
+ax.legend(fontsize=7.2, ncol=3, loc="upper center", bbox_to_anchor=(.5, -0.22), handletextpad=.2, columnspacing=.6)
 ax = fig.add_subplot(gs[0, 2]); lab(ax, "c")
 rooms = ["Aalto", "SDU 1", "SDU 2", "SDU 3", "ROBOD 3", "ROBOD 4", "ROBOD 5"]
 for i, r in enumerate(rooms):
@@ -161,8 +162,8 @@ for i, r in enumerate(rooms):
     for tag, col, dx in [("E1", RE, -.15), ("OE", BL, .15)]:
         v = p[f"{tag}_c_a"]; lo, hi = b[f"{tag}_c_a"].quantile([.025, .975])
         ax.errorbar(i + dx, v, yerr=[[max(v - lo, 0)], [max(hi - v, 0)]], fmt="o", ms=3.5, color=col, lw=.9, capsize=1.5, label=("E1 diff+OLS" if tag == "E1" else "output error") if i == 0 else None)
-ax.axhline(1, color=GR, ls="--", lw=.8); ax.axhline(0, color=GR, lw=.5); ax.set_xticks(range(len(rooms))); ax.set_xticklabels(rooms, rotation=50, ha="right", fontsize=6.3)
-ax.set_ylabel("emission scale $c_a$"); ax.set_title("Known volume", fontsize=7.5); ax.legend(fontsize=6, loc="center right")
+ax.axhline(1, color=GR, ls="--", lw=.8); ax.axhline(0, color=GR, lw=.5); ax.set_xticks(range(len(rooms))); ax.set_xticklabels(rooms, rotation=50, ha="right", fontsize=7.6)
+ax.set_ylabel("emission scale $c_a$"); ax.set_title("Known volume", fontsize=9); ax.legend(fontsize=7.2, loc="center right")
 # d: held-out day trace
 spec = spec_from_file_location("oe45", "45_output_error.py"); O45 = module_from_spec(spec); spec.loader.exec_module(O45)
 x, N, Z, seg, dt, meta = O45.build("Aalto"); day = meta["day"]; dd = meta["frame"]
@@ -175,10 +176,10 @@ P(f"Fig d: held-out day {held}, segment {len(m)} min; RMSE OE {rm(sim_oe):.1f}, 
 ax = fig.add_subplot(gs[1, :]); lab(ax, "d", x=-0.05)
 ax.plot(hrs, x[m], color=K, lw=.9, label="observed excess"); ax.plot(hrs, sim_oe, color=BL, lw=1.1, label=f"output error, simulated from the first value (RMSE {rm(sim_oe):.0f} ppm)")
 ax.plot(hrs, sim_e1, color=RE, lw=1.1, ls="--", label=f"E1 parameters, simulated (RMSE {rm(sim_e1):.0f} ppm)")
-ax.set_ylabel("excess CO$_2$ (ppm)"); ax.legend(fontsize=6.3, ncol=1, loc="upper right"); ax.set_ylim(-20, 980); ax.set_xlim(hrs[0], hrs[-1])
-ax.text(0, 1.04, f"Aalto, {t[0]:%d %b %Y}: held-out day ({len(m)} min); parameters fitted on the other days", transform=ax.transAxes, fontsize=7.5); ax.tick_params(labelbottom=False)
-ax2 = fig.add_subplot(gs[2, :], sharex=ax); ax2.step(hrs, N[m], where="post", color=VE, lw=1); ax2.set_ylabel("occupants", fontsize=6); ax2.tick_params(labelbottom=False)
-ax3 = fig.add_subplot(gs[3, :], sharex=ax); ax3.plot(hrs, dd.Q.values[m] / 3.6, color=PU, lw=1); ax3.set_ylabel("airflow\n(L s$^{-1}$)", fontsize=6); ax3.set_xlabel("hours from segment start")
+ax.set_ylabel("excess CO$_2$ (ppm)"); ax.legend(fontsize=7.6, ncol=1, loc="upper right"); ax.set_ylim(-20, 980); ax.set_xlim(hrs[0], hrs[-1])
+ax.text(0.04, 1.04, f"Aalto, {t[0]:%d %b %Y}: held-out day ({len(m)} min); parameters fitted on the other days", transform=ax.transAxes, fontsize=9); ax.tick_params(labelbottom=False)
+ax2 = fig.add_subplot(gs[2, :], sharex=ax); ax2.step(hrs, N[m], where="post", color=VE, lw=1); ax2.set_ylabel("occupants", fontsize=7.2); ax2.tick_params(labelbottom=False)
+ax3 = fig.add_subplot(gs[3, :], sharex=ax); ax3.plot(hrs, dd.Q.values[m] / 3.6, color=PU, lw=1); ax3.set_ylabel("airflow\n(L s$^{-1}$)", fontsize=7.2); ax3.set_xlabel("hours from segment start")
 save(fig, "v7_fig_estimators")
 
 MF = pd.read_csv(R + "meta_feedback.csv"); ME = pd.read_csv(R + "meta_feedback_extra.csv")
@@ -192,7 +193,7 @@ for st, mk, ls in [(1, "o", "-"), (5, "s", "--"), (15, "^", ":")]:
     d = W[W.step == st]; b = np.polyfit(d.pcorr, d.omit, 1); xx = np.array([0, 1.0]); ax.plot(xx, np.polyval(b, xx), ls, color=K, lw=.7)
     ax.plot([], [], mk, ls=ls, color=K, ms=3, lw=.7, label=f"{st}-min sampling (r = {np.corrcoef(d.pcorr, d.omit)[0, 1]:.2f})")
 ax.axhline(0, color=GR, lw=.6); ax.set_xlabel("uncentred partial correlation $\\rho$ of $N$ with $xD$ (eq. 3)"); ax.set_ylabel("$\\hat\\lambda_D$ without $N$ minus with $N$ (h$^{-1}$)")
-ax.legend(fontsize=6, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2, markerscale=1.6, columnspacing=.8); ax.set_xlim(-.02, 1)
+ax.legend(fontsize=7.2, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2, markerscale=1.6, columnspacing=.8); ax.set_xlim(-.02, 1)
 ax = axs[1]; lab(ax, "b", x=-0.32); y = 0; ticks = []; labels = []
 for r in MF.itertuples():
     col = BL if r.room.startswith("office") else VE; lo, hi = np.exp(r.logratio - 1.96 * r.se_logratio), np.exp(r.logratio + 1.96 * r.se_logratio)
@@ -211,6 +212,6 @@ for grp, nm, col in [("Aalborg offices", "Offices (meta)", BL), ("SDU rooms", "S
     ax.plot([g.pi_lo, g.pi_hi], [y, y], color=col, lw=3, alpha=.25, solid_capstyle="butt"); ax.plot([g.dl_lo, g.dl_hi], [y, y], color=col, lw=1.4); ax.plot(g.ratio, y, "D", color=col, ms=5)
     ax.errorbar(g.ratio, y - .33, xerr=[[g.ratio - g.hksj_lo], [g.hksj_hi - g.ratio]], fmt="none", ecolor=col, lw=.7, capsize=1.5)
     ticks.append(y); labels.append(f"{nm}: {g.ratio:.2f}"); y -= 1
-ax.axvline(1, color=GR, ls="--", lw=.8); ax.set_xscale("log"); ax.set_xlim(.02, 5); ax.set_yticks(ticks); ax.set_yticklabels(labels, fontsize=6.3)
+ax.axvline(1, color=GR, ls="--", lw=.8); ax.set_xscale("log"); ax.set_xlim(.02, 5); ax.set_yticks(ticks); ax.set_yticklabels(labels, fontsize=7.6)
 ax.set_xlabel("ratio without / with head count")
 save(fig, "v7_fig_feedback"); P("meta extra\n" + ME.round(3).to_string(index=False)); num.close()
